@@ -1,0 +1,709 @@
+   Compiling blake3 v1.8.7
+   Compiling nu-ansi-term v0.50.3
+   Compiling matchers v0.2.0
+   Compiling darner-core v0.1.0 (C:\Users\http\Documents\Codex\2026-12-31\new-chat-2\native\crates\darner-core)
+   Compiling fast-bcpack v0.2.0
+   Compiling tracing-attributes v0.1.31
+   Compiling windows-interface v0.59.3
+   Compiling windows-implement v0.60.2
+   Compiling thiserror-impl v2.0.21
+   Compiling darner-opus v0.1.0 (C:\Users\http\Documents\Codex\2026-12-31\new-chat-2\native\crates\darner-opus)
+   Compiling darner-deflate v0.1.0 (C:\Users\http\Documents\Codex\2026-12-31\new-chat-2\native\crates\darner-deflate)
+   Compiling truekeys-host v0.6.2 (C:\Users\http\Documents\Codex\2026-12-31\new-chat-2\native\truekeys\crates\host)
+   Compiling darner-mp v0.1.0 (C:\Users\http\Documents\Codex\2026-12-31\new-chat-2\crates\darner-mp)
+   Compiling truekeys-controls v0.6.2 (C:\Users\http\Documents\Codex\2026-12-31\new-chat-2\native\truekeys\crates\controls)
+   Compiling darner-formats v0.1.0 (C:\Users\http\Documents\Codex\2026-12-31\new-chat-2\native\crates\darner-formats)
+   Compiling zlib-rs v0.6.8
+   Compiling darner-coop v0.1.0 (C:\Users\http\Documents\Codex\2026-12-31\new-chat-2\crates\darner-coop)
+   Compiling truekeys-runtime v0.6.2 (C:\Users\http\Documents\Codex\2026-12-31\new-chat-2\native\truekeys\crates\runtime)
+   Compiling darner-mp-relay v0.1.0 (C:\Users\http\Documents\Codex\2026-12-31\new-chat-2\crates\darner-mp-relay)
+   Compiling opus-pure v0.2.4
+   Compiling darner-pc v0.1.0 (C:\Users\http\Documents\Codex\2026-12-31\new-chat-2\native\crates\darner-pc)
+   Compiling windows-core v0.62.2
+   Compiling windows-collections v0.3.2
+   Compiling windows-numerics v0.3.1
+   Compiling windows-future v0.3.2
+   Compiling windows v0.62.2
+   Compiling thiserror v2.0.21
+   Compiling darner-pe v0.1.0 (C:\Users\http\Documents\Codex\2026-12-31\new-chat-2\native\crates\darner-pe)
+   Compiling tracing v0.1.44
+   Compiling tracing-subscriber v0.3.23
+   Compiling darner-grips v0.1.0 (C:\Users\http\Documents\Codex\2026-12-31\new-chat-2\native\crates\darner-grips)
+warning: unexpected `cfg` condition value: `live-verify`
+     --> C:\Users\http\Documents\Codex\2026-12-31\new-chat-2\crates\darner-coop\src\coop.rs:15374:17
+      |
+15374 | #[cfg(any(test, feature = "live-verify"))]
+      |                 ^^^^^^^^^^^^^^^^^^^^^^^
+      |
+      = note: expected values for `feature` are: `coop`, `coop-standalone`, and `default`
+      = help: consider adding `live-verify` as a feature in `Cargo.toml`
+      = note: see <https://doc.rust-lang.org/nightly/rustc/check-cfg/cargo-specifics.html> for more information about checking conditional configuration
+      = note: `#[warn(unexpected_cfgs)]` on by default
+
+warning: unexpected `cfg` condition value: `live-verify`
+     --> C:\Users\http\Documents\Codex\2026-12-31\new-chat-2\crates\darner-coop\src\coop.rs:15383:17
+      |
+15383 | #[cfg(any(test, feature = "live-verify"))]
+      |                 ^^^^^^^^^^^^^^^^^^^^^^^
+      |
+      = note: expected values for `feature` are: `coop`, `coop-standalone`, and `default`
+      = help: consider adding `live-verify` as a feature in `Cargo.toml`
+      = note: see <https://doc.rust-lang.org/nightly/rustc/check-cfg/cargo-specifics.html> for more information about checking conditional configuration
+
+warning: unexpected `cfg` condition value: `live-verify`
+     --> C:\Users\http\Documents\Codex\2026-12-31\new-chat-2\crates\darner-coop\src\coop.rs:15406:17
+      |
+15406 | #[cfg(any(test, feature = "live-verify"))]
+      |                 ^^^^^^^^^^^^^^^^^^^^^^^
+      |
+      = note: expected values for `feature` are: `coop`, `coop-standalone`, and `default`
+      = help: consider adding `live-verify` as a feature in `Cargo.toml`
+      = note: see <https://doc.rust-lang.org/nightly/rustc/check-cfg/cargo-specifics.html> for more information about checking conditional configuration
+
+warning: unexpected `cfg` condition value: `live-verify`
+     --> C:\Users\http\Documents\Codex\2026-12-31\new-chat-2\crates\darner-coop\src\coop.rs:15409:17
+      |
+15409 | #[cfg(any(test, feature = "live-verify"))]
+      |                 ^^^^^^^^^^^^^^^^^^^^^^^
+      |
+      = note: expected values for `feature` are: `coop`, `coop-standalone`, and `default`
+      = help: consider adding `live-verify` as a feature in `Cargo.toml`
+      = note: see <https://doc.rust-lang.org/nightly/rustc/check-cfg/cargo-specifics.html> for more information about checking conditional configuration
+
+warning: unexpected `cfg` condition value: `live-verify`
+     --> C:\Users\http\Documents\Codex\2026-12-31\new-chat-2\crates\darner-coop\src\coop.rs:15416:17
+      |
+15416 | #[cfg(any(test, feature = "live-verify"))]
+      |                 ^^^^^^^^^^^^^^^^^^^^^^^
+      |
+      = note: expected values for `feature` are: `coop`, `coop-standalone`, and `default`
+      = help: consider adding `live-verify` as a feature in `Cargo.toml`
+      = note: see <https://doc.rust-lang.org/nightly/rustc/check-cfg/cargo-specifics.html> for more information about checking conditional configuration
+
+warning: unexpected `cfg` condition value: `live-verify`
+     --> C:\Users\http\Documents\Codex\2026-12-31\new-chat-2\crates\darner-coop\src\coop.rs:15421:17
+      |
+15421 | #[cfg(any(test, feature = "live-verify"))]
+      |                 ^^^^^^^^^^^^^^^^^^^^^^^
+      |
+      = note: expected values for `feature` are: `coop`, `coop-standalone`, and `default`
+      = help: consider adding `live-verify` as a feature in `Cargo.toml`
+      = note: see <https://doc.rust-lang.org/nightly/rustc/check-cfg/cargo-specifics.html> for more information about checking conditional configuration
+
+warning: unexpected `cfg` condition value: `live-verify`
+     --> C:\Users\http\Documents\Codex\2026-12-31\new-chat-2\crates\darner-coop\src\coop.rs:15433:17
+      |
+15433 | #[cfg(any(test, feature = "live-verify"))]
+      |                 ^^^^^^^^^^^^^^^^^^^^^^^
+      |
+      = note: expected values for `feature` are: `coop`, `coop-standalone`, and `default`
+      = help: consider adding `live-verify` as a feature in `Cargo.toml`
+      = note: see <https://doc.rust-lang.org/nightly/rustc/check-cfg/cargo-specifics.html> for more information about checking conditional configuration
+
+warning: unexpected `cfg` condition value: `live-verify`
+     --> C:\Users\http\Documents\Codex\2026-12-31\new-chat-2\crates\darner-coop\src\coop.rs:15451:17
+      |
+15451 | #[cfg(any(test, feature = "live-verify"))]
+      |                 ^^^^^^^^^^^^^^^^^^^^^^^
+      |
+      = note: expected values for `feature` are: `coop`, `coop-standalone`, and `default`
+      = help: consider adding `live-verify` as a feature in `Cargo.toml`
+      = note: see <https://doc.rust-lang.org/nightly/rustc/check-cfg/cargo-specifics.html> for more information about checking conditional configuration
+
+warning: unexpected `cfg` condition value: `live-verify`
+     --> C:\Users\http\Documents\Codex\2026-12-31\new-chat-2\crates\darner-coop\src\coop.rs:15538:25
+      |
+15538 |         #[cfg(any(test, feature = "live-verify"))]
+      |                         ^^^^^^^^^^^^^^^^^^^^^^^
+      |
+      = note: expected values for `feature` are: `coop`, `coop-standalone`, and `default`
+      = help: consider adding `live-verify` as a feature in `Cargo.toml`
+      = note: see <https://doc.rust-lang.org/nightly/rustc/check-cfg/cargo-specifics.html> for more information about checking conditional configuration
+
+warning: unexpected `cfg` condition value: `live-verify`
+     --> C:\Users\http\Documents\Codex\2026-12-31\new-chat-2\crates\darner-coop\src\coop.rs:15540:25
+      |
+15540 |         #[cfg(any(test, feature = "live-verify"))]
+      |                         ^^^^^^^^^^^^^^^^^^^^^^^
+      |
+      = note: expected values for `feature` are: `coop`, `coop-standalone`, and `default`
+      = help: consider adding `live-verify` as a feature in `Cargo.toml`
+      = note: see <https://doc.rust-lang.org/nightly/rustc/check-cfg/cargo-specifics.html> for more information about checking conditional configuration
+
+warning: unexpected `cfg` condition value: `live-verify`
+     --> C:\Users\http\Documents\Codex\2026-12-31\new-chat-2\crates\darner-coop\src\coop.rs:15581:29
+      |
+15581 |             #[cfg(any(test, feature = "live-verify"))]
+      |                             ^^^^^^^^^^^^^^^^^^^^^^^
+      |
+      = note: expected values for `feature` are: `coop`, `coop-standalone`, and `default`
+      = help: consider adding `live-verify` as a feature in `Cargo.toml`
+      = note: see <https://doc.rust-lang.org/nightly/rustc/check-cfg/cargo-specifics.html> for more information about checking conditional configuration
+
+warning: unexpected `cfg` condition value: `live-verify`
+     --> C:\Users\http\Documents\Codex\2026-12-31\new-chat-2\crates\darner-coop\src\coop.rs:15596:33
+      |
+15596 |             #[cfg(not(any(test, feature = "live-verify")))]
+      |                                 ^^^^^^^^^^^^^^^^^^^^^^^
+      |
+      = note: expected values for `feature` are: `coop`, `coop-standalone`, and `default`
+      = help: consider adding `live-verify` as a feature in `Cargo.toml`
+      = note: see <https://doc.rust-lang.org/nightly/rustc/check-cfg/cargo-specifics.html> for more information about checking conditional configuration
+
+warning: unexpected `cfg` condition value: `live-verify`
+     --> C:\Users\http\Documents\Codex\2026-12-31\new-chat-2\crates\darner-coop\src\coop.rs:15617:29
+      |
+15617 |             #[cfg(any(test, feature = "live-verify"))]
+      |                             ^^^^^^^^^^^^^^^^^^^^^^^
+      |
+      = note: expected values for `feature` are: `coop`, `coop-standalone`, and `default`
+      = help: consider adding `live-verify` as a feature in `Cargo.toml`
+      = note: see <https://doc.rust-lang.org/nightly/rustc/check-cfg/cargo-specifics.html> for more information about checking conditional configuration
+
+warning: unexpected `cfg` condition value: `live-verify`
+     --> C:\Users\http\Documents\Codex\2026-12-31\new-chat-2\crates\darner-coop\src\coop.rs:15640:33
+      |
+15640 |             #[cfg(not(any(test, feature = "live-verify")))]
+      |                                 ^^^^^^^^^^^^^^^^^^^^^^^
+      |
+      = note: expected values for `feature` are: `coop`, `coop-standalone`, and `default`
+      = help: consider adding `live-verify` as a feature in `Cargo.toml`
+      = note: see <https://doc.rust-lang.org/nightly/rustc/check-cfg/cargo-specifics.html> for more information about checking conditional configuration
+
+warning: unexpected `cfg` condition value: `live-verify`
+     --> C:\Users\http\Documents\Codex\2026-12-31\new-chat-2\crates\darner-coop\src\hook.rs:28114:7
+      |
+28114 | #[cfg(feature = "live-verify")]
+      |       ^^^^^^^^^^^^^^^^^^^^^^^
+      |
+      = note: expected values for `feature` are: `coop`, `coop-standalone`, and `default`
+      = help: consider adding `live-verify` as a feature in `Cargo.toml`
+      = note: see <https://doc.rust-lang.org/nightly/rustc/check-cfg/cargo-specifics.html> for more information about checking conditional configuration
+
+warning: unexpected `cfg` condition value: `live-verify`
+     --> C:\Users\http\Documents\Codex\2026-12-31\new-chat-2\crates\darner-coop\src\hook.rs:22750:11
+      |
+22750 |     #[cfg(feature = "live-verify")]
+      |           ^^^^^^^^^^^^^^^^^^^^^^^
+      |
+      = note: expected values for `feature` are: `coop`, `coop-standalone`, and `default`
+      = help: consider adding `live-verify` as a feature in `Cargo.toml`
+      = note: see <https://doc.rust-lang.org/nightly/rustc/check-cfg/cargo-specifics.html> for more information about checking conditional configuration
+
+warning: unexpected `cfg` condition value: `live-verify`
+     --> C:\Users\http\Documents\Codex\2026-12-31\new-chat-2\crates\darner-coop\src\hook.rs:22797:11
+      |
+22797 |     #[cfg(feature = "live-verify")]
+      |           ^^^^^^^^^^^^^^^^^^^^^^^
+      |
+      = note: expected values for `feature` are: `coop`, `coop-standalone`, and `default`
+      = help: consider adding `live-verify` as a feature in `Cargo.toml`
+      = note: see <https://doc.rust-lang.org/nightly/rustc/check-cfg/cargo-specifics.html> for more information about checking conditional configuration
+
+warning: unexpected `cfg` condition value: `live-verify`
+     --> C:\Users\http\Documents\Codex\2026-12-31\new-chat-2\crates\darner-coop\src\hook.rs:22785:19
+      |
+22785 |             #[cfg(feature = "live-verify")]
+      |                   ^^^^^^^^^^^^^^^^^^^^^^^
+      |
+      = note: expected values for `feature` are: `coop`, `coop-standalone`, and `default`
+      = help: consider adding `live-verify` as a feature in `Cargo.toml`
+      = note: see <https://doc.rust-lang.org/nightly/rustc/check-cfg/cargo-specifics.html> for more information about checking conditional configuration
+
+warning: unexpected `cfg` condition value: `live-verify`
+     --> C:\Users\http\Documents\Codex\2026-12-31\new-chat-2\crates\darner-coop\src\hook.rs:28272:11
+      |
+28272 |     #[cfg(feature = "live-verify")]
+      |           ^^^^^^^^^^^^^^^^^^^^^^^
+      |
+      = note: expected values for `feature` are: `coop`, `coop-standalone`, and `default`
+      = help: consider adding `live-verify` as a feature in `Cargo.toml`
+      = note: see <https://doc.rust-lang.org/nightly/rustc/check-cfg/cargo-specifics.html> for more information about checking conditional configuration
+
+warning: unexpected `cfg` condition value: `live-verify`
+     --> C:\Users\http\Documents\Codex\2026-12-31\new-chat-2\crates\darner-coop\src\hook.rs:34107:11
+      |
+34107 |     #[cfg(feature = "live-verify")]
+      |           ^^^^^^^^^^^^^^^^^^^^^^^
+      |
+      = note: expected values for `feature` are: `coop`, `coop-standalone`, and `default`
+      = help: consider adding `live-verify` as a feature in `Cargo.toml`
+      = note: see <https://doc.rust-lang.org/nightly/rustc/check-cfg/cargo-specifics.html> for more information about checking conditional configuration
+
+warning: unexpected `cfg` condition value: `live-verify`
+     --> C:\Users\http\Documents\Codex\2026-12-31\new-chat-2\crates\darner-coop\src\hook.rs:33974:15
+      |
+33974 |         #[cfg(feature = "live-verify")]
+      |               ^^^^^^^^^^^^^^^^^^^^^^^
+      |
+      = note: expected values for `feature` are: `coop`, `coop-standalone`, and `default`
+      = help: consider adding `live-verify` as a feature in `Cargo.toml`
+      = note: see <https://doc.rust-lang.org/nightly/rustc/check-cfg/cargo-specifics.html> for more information about checking conditional configuration
+
+warning: unexpected `cfg` condition value: `live-verify`
+     --> C:\Users\http\Documents\Codex\2026-12-31\new-chat-2\crates\darner-coop\src\hook.rs:35042:11
+      |
+35042 |     #[cfg(feature = "live-verify")]
+      |           ^^^^^^^^^^^^^^^^^^^^^^^
+      |
+      = note: expected values for `feature` are: `coop`, `coop-standalone`, and `default`
+      = help: consider adding `live-verify` as a feature in `Cargo.toml`
+      = note: see <https://doc.rust-lang.org/nightly/rustc/check-cfg/cargo-specifics.html> for more information about checking conditional configuration
+
+warning: unexpected `cfg` condition value: `live-verify`
+     --> C:\Users\http\Documents\Codex\2026-12-31\new-chat-2\crates\darner-coop\src\hook.rs:37835:11
+      |
+37835 |     #[cfg(feature = "live-verify")]
+      |           ^^^^^^^^^^^^^^^^^^^^^^^
+      |
+      = note: expected values for `feature` are: `coop`, `coop-standalone`, and `default`
+      = help: consider adding `live-verify` as a feature in `Cargo.toml`
+      = note: see <https://doc.rust-lang.org/nightly/rustc/check-cfg/cargo-specifics.html> for more information about checking conditional configuration
+
+warning: unexpected `cfg` condition value: `live-verify`
+     --> C:\Users\http\Documents\Codex\2026-12-31\new-chat-2\crates\darner-coop\src\hook.rs:37718:15
+      |
+37718 |         #[cfg(feature = "live-verify")]
+      |               ^^^^^^^^^^^^^^^^^^^^^^^
+      |
+      = note: expected values for `feature` are: `coop`, `coop-standalone`, and `default`
+      = help: consider adding `live-verify` as a feature in `Cargo.toml`
+      = note: see <https://doc.rust-lang.org/nightly/rustc/check-cfg/cargo-specifics.html> for more information about checking conditional configuration
+
+warning: unexpected `cfg` condition value: `live-verify`
+     --> C:\Users\http\Documents\Codex\2026-12-31\new-chat-2\crates\darner-coop\src\hook.rs:37774:23
+      |
+37774 |                 #[cfg(feature = "live-verify")]
+      |                       ^^^^^^^^^^^^^^^^^^^^^^^
+      |
+      = note: expected values for `feature` are: `coop`, `coop-standalone`, and `default`
+      = help: consider adding `live-verify` as a feature in `Cargo.toml`
+      = note: see <https://doc.rust-lang.org/nightly/rustc/check-cfg/cargo-specifics.html> for more information about checking conditional configuration
+
+warning: unexpected `cfg` condition value: `live-verify`
+     --> C:\Users\http\Documents\Codex\2026-12-31\new-chat-2\crates\darner-coop\src\hook.rs:45890:31
+      |
+45890 |                         #[cfg(feature = "live-verify")]
+      |                               ^^^^^^^^^^^^^^^^^^^^^^^
+      |
+      = note: expected values for `feature` are: `coop`, `coop-standalone`, and `default`
+      = help: consider adding `live-verify` as a feature in `Cargo.toml`
+      = note: see <https://doc.rust-lang.org/nightly/rustc/check-cfg/cargo-specifics.html> for more information about checking conditional configuration
+
+   Compiling darner-loader v0.1.0 (C:\Users\http\Documents\Codex\2026-12-31\new-chat-2\native\crates\darner-loader)
+   Compiling darner-game v0.1.0 (C:\Users\http\Documents\Codex\2026-12-31\new-chat-2\native\crates\darner-game)
+   Compiling darner-input v0.1.0 (C:\Users\http\Documents\Codex\2026-12-31\new-chat-2\native\crates\darner-input)
+warning: constant `MAP_DRAG_SENS` is never used
+    --> crates\darner-input\src\mouselook.rs:1218:7
+     |
+1218 | const MAP_DRAG_SENS: f32 = 2.5;
+     |       ^^^^^^^^^^^^^
+     |
+     = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `darner-input` (lib) generated 1 warning
+warning: `darner-coop` (lib) generated 26 warnings
+   Compiling darner-sound v0.1.0 (C:\Users\http\Documents\Codex\2026-12-31\new-chat-2\native\crates\darner-sound)
+warning: unused import: `windows::Win32::Graphics::Direct3D12::*`
+ --> crates\darner-pc\src\render\neural_tests.rs:4:5
+  |
+4 | use windows::Win32::Graphics::Direct3D12::*;
+  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `windows::Win32::Graphics::Direct3D`
+ --> crates\darner-pc\src\render\renewed\nearby.rs:5:5
+  |
+5 | use windows::Win32::Graphics::Direct3D::*;
+  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: unused import: `windows::Win32::Graphics::Direct3D`
+ --> crates\darner-pc\src\render\renewed\sun.rs:5:5
+  |
+5 | use windows::Win32::Graphics::Direct3D::*;
+  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: value assigned to `before` is never read
+   --> crates\darner-pc\src\render\lead.rs:477:53
+    |
+477 | ...   let (mut tick, mut card, mut n, mut handed, mut before, mut from, mut longest) = (0.0f64, 0.0f64, 0, 0.0f64, 0.0f64, 0.0, 0.0...
+    |                                                   ^^^^^^^^^^ this value is reassigned later and never used
+...
+511 | ...       (before, handed) = (handed, last + 11.0 + uneven(3));
+    |            ------ `before` is overwritten here before the previous value is read
+    |
+    = note: `#[warn(unused_assignments)]` (part of `#[warn(unused)]`) on by default
+
+warning: variable does not need to be mutable
+   --> crates\darner-pc\src\render\smooth_tests.rs:105:9
+    |
+105 |     let mut brightest = |[wide, high]: [u32; 2], lone: bool| {
+    |         ----^^^^^^^^^
+    |         |
+    |         help: remove this `mut`
+    |
+    = note: `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default
+
+warning: struct `Shown` is never constructed
+   --> crates\darner-pc\src\achievements.rs:234:19
+    |
+234 | pub(crate) struct Shown {
+    |                   ^^^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: function `shown` is never used
+   --> crates\darner-pc\src\achievements.rs:253:15
+    |
+253 | pub(crate) fn shown() -> Vec<Shown> {
+    |               ^^^^^
+
+warning: constant `WRITTEN` is never used
+  --> crates\darner-pc\src\engine\water_order.rs:25:7
+   |
+25 | const WRITTEN: usize = 0x9D310;
+   |       ^^^^^^^
+
+warning: method `text` is never used
+  --> crates\darner-pc\src\panels\f1\mod.rs:70:8
+   |
+65 | impl Opt {
+   | -------- method in this implementation
+...
+70 |     fn text(&self, pick: Pick) -> String {
+   |        ^^^^
+
+warning: constant `WORKING` is never used
+  --> crates\darner-pc\src\panels\f1\advanced.rs:45:18
+   |
+45 | pub(super) const WORKING: &[&str] =
+   |                  ^^^^^^^
+
+warning: function `start_vars` is never used
+  --> crates\darner-pc\src\panels\f1\advanced.rs:59:8
+   |
+59 | pub fn start_vars(value: impl Fn(&str) -> Option<String>) -> Vec<(&'static str, &'static str)> {
+   |        ^^^^^^^^^^
+
+warning: struct `StartRow` is never constructed
+   --> crates\darner-pc\src\panels\f1\extra.rs:979:12
+    |
+979 | pub struct StartRow {
+    |            ^^^^^^^^
+
+warning: function `start_rows` is never used
+   --> crates\darner-pc\src\panels\f1\extra.rs:989:8
+    |
+989 | pub fn start_rows() -> Vec<StartRow> {
+    |        ^^^^^^^^^^
+
+warning: function `env_chooses` is never used
+    --> crates\darner-pc\src\panels\f1\extra.rs:1233:8
+     |
+1233 | pub fn env_chooses(value: Option<&std::ffi::OsStr>) -> bool {
+     |        ^^^^^^^^^^^
+
+warning: field `line` is never read
+  --> crates\darner-pc\src\panels\f1\file.rs:14:16
+   |
+13 | pub(super) struct Entry<'a> {
+   |                   ----- field in this struct
+14 |     pub(super) line: usize,
+   |                ^^^^
+
+warning: method `strays` is never used
+  --> crates\darner-pc\src\panels\f1\file.rs:72:19
+   |
+54 | impl File {
+   | --------- method in this implementation
+...
+72 |     pub(super) fn strays(&self) -> impl Iterator<Item = usize> + '_ {
+   |                   ^^^^^^
+
+warning: function `values` is never used
+   --> crates\darner-pc\src\panels\f1\file.rs:145:15
+    |
+145 | pub(super) fn values(setting: &Setting) -> String {
+    |               ^^^^^^
+
+warning: function `when` is never used
+   --> crates\darner-pc\src\panels\f1\file.rs:172:15
+    |
+172 | pub(super) fn when(when: When) -> String {
+    |               ^^^^
+
+warning: function `default_text` is never used
+   --> crates\darner-pc\src\panels\f1\file.rs:202:15
+    |
+202 | pub(super) fn default_text() -> String {
+    |               ^^^^^^^^^^^^
+
+warning: function `lighting_choices` is never used
+   --> crates\darner-pc\src\panels\f1\lighting.rs:175:8
+    |
+175 | pub fn lighting_choices(settings: &Path) {
+    |        ^^^^^^^^^^^^^^^^
+
+warning: function `open_from_pause` is never used
+    --> crates\darner-pc\src\panels\f1\look.rs:4432:15
+     |
+4432 | pub(super) fn open_from_pause(s: &mut State) {
+     |               ^^^^^^^^^^^^^^^
+
+warning: function `is_open` is never used
+   --> crates\darner-pc\src\panels\f1\menu.rs:251:8
+    |
+251 | pub fn is_open() -> bool {
+    |        ^^^^^^^
+
+warning: variant `Good` is never constructed
+  --> crates\darner-pc\src\panels\f1\overlay\dmenu.rs:35:5
+   |
+34 | pub enum Mark {
+   |          ---- variant in this enum
+35 |     Good,
+   |     ^^^^
+   |
+   = note: `Mark` has derived impls for the traits `Debug` and `Clone`, but these are intentionally ignored during dead code analysis
+
+warning: method `opens_menu` is never used
+   --> crates\darner-pc\src\panels\f1\overlay\dmenu.rs:127:12
+    |
+119 | impl BarSpot {
+    | ------------ method in this implementation
+...
+127 |     pub fn opens_menu(self) -> bool {
+    |            ^^^^^^^^^^
+
+warning: function `render` is never used
+   --> crates\darner-pc\src\panels\f1\overlay\dmenu.rs:949:4
+    |
+949 | fn render(v: &MenuView, height: u32) -> Option<(Canvas, Hits)> {
+    |    ^^^^^^
+
+warning: method `count` is never used
+   --> crates\darner-pc\src\panels\f1\share.rs:262:19
+    |
+259 | impl Plan {
+    | --------- method in this implementation
+...
+262 |     pub(super) fn count(&self) -> usize {
+    |                   ^^^^^
+
+warning: function `stamp` is never used
+   --> crates\darner-pc\src\panels\f1\tools.rs:518:4
+    |
+518 | fn stamp() -> String {
+    |    ^^^^^
+
+warning: function `offer_due` is never used
+   --> crates\darner-pc\src\panels\f1\tools.rs:853:4
+    |
+853 | fn offer_due(menu_values: &std::collections::BTreeMap<String, String>) -> bool {
+    |    ^^^^^^^^^
+
+warning: function `can_ask` is never used
+   --> crates\darner-pc\src\panels\f1\tools.rs:860:4
+    |
+860 | fn can_ask() -> bool {
+    |    ^^^^^^^
+
+warning: constant `OFFER_WAIT` is never used
+   --> crates\darner-pc\src\panels\f1\tools.rs:865:7
+    |
+865 | const OFFER_WAIT: std::time::Duration = std::time::Duration::from_secs(20);
+    |       ^^^^^^^^^^
+
+warning: function `first_start_auto_detect` is never used
+   --> crates\darner-pc\src\panels\f1\tools.rs:872:8
+    |
+872 | pub fn first_start_auto_detect(settings: &Path) {
+    |        ^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: function `write_first_start` is never used
+   --> crates\darner-pc\src\panels\f1\tools.rs:918:4
+    |
+918 | fn write_first_start(
+    |    ^^^^^^^^^^^^^^^^^
+
+warning: function `resolution_for_monitor` is never used
+   --> crates\darner-pc\src\panels\f1\tools.rs:960:8
+    |
+960 | pub fn resolution_for_monitor((w, h): (u32, u32)) -> Option<&'static str> {
+    |        ^^^^^^^^^^^^^^^^^^^^^^
+
+warning: function `fit_resolution_to_monitor` is never used
+   --> crates\darner-pc\src\panels\f1\tools.rs:984:8
+    |
+984 | pub fn fit_resolution_to_monitor(settings: &Path, series_s: bool, monitor: Option<(u32, u32)>) {
+    |        ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: function `write_menu_values` is never used
+    --> crates\darner-pc\src\panels\f1\tools.rs:1018:4
+     |
+1018 | fn write_menu_values(settings: &Path, values: &std::collections::BTreeMap<String, String>) -> std::io::Result<()> {
+     |    ^^^^^^^^^^^^^^^^^
+
+warning: field `rays` is never read
+  --> crates\darner-pc\src\render\card.rs:27:5
+   |
+21 | struct Can {
+   |        --- field in this struct
+...
+27 |     rays: i32,
+   |     ^^^^
+   |
+   = note: `Can` has derived impls for the traits `Debug` and `Clone`, but these are intentionally ignored during dead code analysis
+
+warning: field `unread` is never read
+  --> crates\darner-pc\src\settings\mod.rs:74:5
+   |
+71 | struct State {
+   |        ----- field in this struct
+...
+74 |     unread: Option<String>,
+   |     ^^^^^^
+
+warning: function `trouble` is never used
+   --> crates\darner-pc\src\settings\mod.rs:310:15
+    |
+310 | pub(crate) fn trouble() -> Option<String> {
+    |               ^^^^^^^
+
+warning: variable `ENABLED` should have a snake case name
+   --> crates\darner-pc\src\render\driver_profile.rs:171:10
+    |
+171 |     let [ENABLED, POSSIBLE, ASKED, IN_IT]: [u32; 4] = [1, 2, 4, 16];
+    |          ^^^^^^^ help: convert the identifier to snake case: `enabled`
+    |
+    = note: `#[warn(non_snake_case)]` (part of `#[warn(nonstandard_style)]`) on by default
+
+warning: variable `POSSIBLE` should have a snake case name
+   --> crates\darner-pc\src\render\driver_profile.rs:171:19
+    |
+171 |     let [ENABLED, POSSIBLE, ASKED, IN_IT]: [u32; 4] = [1, 2, 4, 16];
+    |                   ^^^^^^^^ help: convert the identifier to snake case: `possible`
+
+warning: variable `ASKED` should have a snake case name
+   --> crates\darner-pc\src\render\driver_profile.rs:171:29
+    |
+171 |     let [ENABLED, POSSIBLE, ASKED, IN_IT]: [u32; 4] = [1, 2, 4, 16];
+    |                             ^^^^^ help: convert the identifier to snake case: `asked`
+
+warning: variable `IN_IT` should have a snake case name
+   --> crates\darner-pc\src\render\driver_profile.rs:171:36
+    |
+171 |     let [ENABLED, POSSIBLE, ASKED, IN_IT]: [u32; 4] = [1, 2, 4, 16];
+    |                                    ^^^^^ help: convert the identifier to snake case: `in_it`
+
+warning: `darner-pc` (lib test) generated 42 warnings (run `cargo fix --lib -p darner-pc --tests` to apply 2 suggestions)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 7m 26s
+     Running unittests src\lib.rs (target\debug\deps\darner_pc-948630f9838bbb23.exe)
+
+running 73 tests
+test engine::order::tests::the_average_follows_and_one_hitch_does_not_throw_it ... ok
+test engine::order::tests::nothing_is_moved_without_need ... ok
+test engine::order::tests::whoever_records_a_job_goes_before_others_until_it_is_done ... ok
+test engine::water_order::tests::every_frame_has_one_passs_wherever_it_came ... ok
+test engine::order::tests::the_longest_goes_first_and_the_rest_keep_their_order ... ok
+test engine::order::tests::half_of_the_threads_keep_the_order ... ok
+test engine::order::tests::lighting_experiment_respects_readiness_and_order_switch ... ok
+test engine::water_order::tests::a_pass_gets_the_first_number_each_time ... ok
+test engine::order::tests::threads_get_the_longest_across_the_rings_end_and_never_one_of_the_next_frame ... ok
+test engine::order::tests::when_a_job_can_begin_is_learnt ... ok
+test engine::order::tests::the_lighting_no_longer_ends_the_frame ... ok
+test engine::water_order::tests::nothing_waits_for_a_change_that_does_not_come ... ok
+test engine::water_order::tests::the_calls_go_where_they_are_said_to ... ok
+test render::recorder::estimate::light_tests::a_frame_without_answers_leaves_the_engine_its_light ... ok
+test render::recorder::tests::a_barrier_for_a_dispatchs_numbers_is_one_for_all_memory ... ok
+test engine::order::tests::the_log_says_what_ended_the_frames ... ok
+test render::recorder::tests::a_draw_waits_for_another_threads_pipeline_but_not_for_long ... ok
+test render::recorder::estimate::light_tests::only_what_is_read_is_gathered ... ok
+test render::recorder::tests::a_plain_table_word_reuses_the_cell_view_and_rejects_a_stale_one ... ok
+test render::recorder::tests::a_picture_nobody_writes_lies_beside_a_full_card_until_it_is_written ... FAILED
+test render::recorder::estimate::light_tests::the_light_over_the_picture_is_whole_in_the_first_frame ... ok
+test render::recorder::tests::a_texture_of_the_files_keeps_what_is_not_copied_over ... ok
+test render::recorder::estimate::light_tests::a_wall_does_not_light_the_room_behind_it ... ok
+test render::recorder::tests::device::the_engines_memory_and_the_records_of_it_are_the_ones_we_draw_with ... ok
+test render::recorder::tests::device::what_the_engine_creates_is_what_it_described ... ok
+test render::recorder::tests::glass::a_copy_has_seven_other_numbers_and_the_rest_as_it_was ... ok
+test render::recorder::estimate::light_tests::what_is_mirrored_is_what_is_there ... ok
+test render::recorder::tests::a_copy_waits_for_the_shaders_that_wrote_its_source ... ok
+test render::recorder::tests::glass::what_the_bottles_cost ... ignored, a measurement
+test render::recorder::tests::hooks::only_the_byte_of_a_yes_or_no_counts ... ok
+test render::recorder::estimate::light_tests::rays_of_probes_find_the_room ... ok
+test render::recorder::tests::device::the_engine_hears_what_it_asks_the_device ... ok
+test render::recorder::tests::a_dispatch_reads_everything_the_engine_bound ... ok
+test render::recorder::tests::only_the_far_windows_wait_unasked ... ok
+test render::recorder::tests::hooks::what_never_comes_true_is_waited_for_no_longer_than_that ... ok
+test render::recorder::tests::hooks::the_engines_calls_reach_the_recorder_and_its_own_functions_as_they_should ... ok
+test render::recorder::tests::clears_copies_and_queries_do_what_the_engine_asks ... ok
+test render::recorder::tests::smooth::fog_is_evened_out_behind_the_step_that_makes_it ... ok
+test render::recorder::estimate::light_tests::nothing_is_dark_when_the_camera_swings ... ok
+test render::recorder::tests::draws_of_every_kind_make_the_picture_they_should ... ok
+test render::recorder::tests::hooks::the_engine_gets_the_memory_it_insists_on_with_ray_tracing_off ... ok
+test render::recorder::tests::sheet::a_contact_sheet_shows_what_is_in_the_textures ... ok
+test render::recorder::tests::structures::a_file_waits_for_room_to_move ... ok
+test render::recorder::tests::smooth::water_is_gathered_behind_the_step_that_resolves_it ... ok
+test render::recorder::tests::structures::a_forgotten_structure_of_instances_costs_no_memory_for_good ... ok
+test render::recorder::tests::estimate::what_rays_would_find_is_estimated ... ok
+test render::recorder::tests::structures::a_structure_built_too_early_is_whole_once_it_is_built_anew ... ok
+test render::recorder::tests::structures::a_file_unpacked_in_a_list_that_never_ran_is_unpacked_again ... ok
+test render::recorder::tests::structures::a_file_moves_only_with_a_list_that_ran ... ok
+test render::recorder::tests::structures::a_structure_of_instances_that_is_read_keeps_the_places_it_names ... ok
+test render::recorder::tests::structures::an_old_place_stays_when_the_list_that_would_forget_it_never_ran ... ok
+test render::recorder::tests::structures::a_structure_of_instances_is_there_at_once_after_a_long_pause ... ok
+test render::recorder::estimate::light_tests::a_beam_before_the_sky_keeps_its_light ... ok
+test render::recorder::tests::structures::rays_hit_what_the_engine_described_on_a_card_of_amds ... ok
+test render::recorder::tests::structures::old_places_do_not_wait_when_they_are_too_many ... ok
+test render::recorder::tests::structures::recorders_build_in_one_buffer_on_a_card_of_amds ... ok
+test render::recorder::tests::structures::rays_hit_what_the_engine_described ... ok
+test render::recorder::tests::structures::structures_of_files_end_up_as_small_as_they_get_on_a_card_of_amds ... FAILED
+test render::recorder::tests::structures::a_structure_of_instances_that_was_lost_comes_back_though_nothing_moves ... ok
+test render::recorder::tests::glass::only_the_material_that_lacks_its_numbers_gets_them_and_only_when_asked ... ok
+test render::recorder::tests::structures::recorders_build_in_one_buffer ... ok
+test render::recorder::tests::whatever_makes_blocks_waits_unasked ... ok
+test render::recorder::tests::the_titles_processor_finds_what_the_card_wrote ... ok
+test render::recorder::tests::structures::structures_of_files_stay_as_they_are_built_if_that_is_wanted ... ok
+test render::recorder::tests::glass::the_row_counts_from_the_next_draw_on_also_in_the_midst_of_a_list ... ok
+test render::recorder::tests::structures::an_instance_of_a_structure_of_instances_is_left_out ... ok
+test render::recorder::tests::structures::a_structure_of_instances_finds_files_where_they_were_when_it_was_built ... ok
+test render::recorder::tests::tables_that_change_places_show_what_they_hold_now ... ok
+test render::recorder::tests::what_is_given_back_waits_for_lists_that_are_older ... ok
+test render::recorder::tests::structures::structures_of_files_end_up_as_small_as_they_get ... FAILED
+test render::recorder::estimate::light_tests::light_stays_where_it_is_while_the_player_walks ... ok
+test render::recorder::tests::the_particles_groups_are_counted_and_run_as_asked ... ok
+test render::recorder::tests::structures::a_structure_of_instances_that_is_read_for_long_is_built_again_by_us ... ok
+
+failures:
+
+---- render::recorder::tests::a_picture_nobody_writes_lies_beside_a_full_card_until_it_is_written stdout ----
+
+thread 'render::recorder::tests::a_picture_nobody_writes_lies_beside_a_full_card_until_it_is_written' (7640) panicked at crates\darner-pc\src\render\recorder_tests.rs:1565:5:
+assertion failed: d.r.textures.get(depth).is_some_and(|t| t.beside)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- render::recorder::tests::structures::structures_of_files_end_up_as_small_as_they_get_on_a_card_of_amds stdout ----
+
+thread 'render::recorder::tests::structures::structures_of_files_end_up_as_small_as_they_get_on_a_card_of_amds' (11420) panicked at crates\darner-pc\src\render\structures_tests.rs:377:5:
+assertion `left == right` failed: nobody knows yet how small it gets
+  left: 6144
+ right: 6656
+
+---- render::recorder::tests::structures::structures_of_files_end_up_as_small_as_they_get stdout ----
+
+thread 'render::recorder::tests::structures::structures_of_files_end_up_as_small_as_they_get' (12304) panicked at crates\darner-pc\src\render\structures_tests.rs:377:5:
+assertion `left == right` failed: nobody knows yet how small it gets
+  left: 6144
+ right: 6656
+
+
+failures:
+    render::recorder::tests::a_picture_nobody_writes_lies_beside_a_full_card_until_it_is_written
+    render::recorder::tests::structures::structures_of_files_end_up_as_small_as_they_get
+    render::recorder::tests::structures::structures_of_files_end_up_as_small_as_they_get_on_a_card_of_amds
+
+test result: FAILED. 69 passed; 3 failed; 1 ignored; 0 measured; 1370 filtered out; finished in 32.06s
+
+error: test failed, to rerun pass `-p darner-pc --lib`

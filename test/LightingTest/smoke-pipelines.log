@@ -1,0 +1,13 @@
+2026-12-31T13:29:15.660589Z  INFO darner_pc::start: the game's PC version, build dev
+2026-12-31T13:29:15.662087Z  INFO darner_pc::start: this version: v2026.12.27.01
+2026-12-31T13:29:15.664292Z  INFO darner_pc::start: the game's files: C:\games\by Decepticon\GTA.6.Recomp-InsaneRamZes\Game; the player's: C:\Users\<user>\Documents\Codex\2026-12-31\new-chat-2\LightingTest\smoke-data\7952987A; what can be made again: C:\Users\<user>\Documents\Codex\2026-12-31\new-chat-2\LightingTest\smoke-cache
+2026-12-31T13:29:15.969981Z  INFO darner_pc::render::driver_profile: PC renderer: the driver's profile for this program is "Hustler", with 2048 MiB for its programs
+2026-12-31T13:29:15.970369Z  INFO darner_pc::render::driver_profile: PC renderer: the driver's own files of compiled programs: on; no limit
+2026-12-31T13:29:15.970823Z  INFO darner_pc::render::driver_profile: PC renderer: the driver's own hold on the frames: vertical sync off; no limit of its own
+2026-12-31T13:29:15.971313Z  INFO darner_pc::render::driver_profile: PC renderer: the driver's other settings for this program: textures: HIGH PERFORMANCE; Resizable BAR: nothing set
+2026-12-31T13:29:15.993838Z  INFO darner_pc::render::driver_profile: PC renderer: the driver keeps 2048 MiB for this program's programs
+2026-12-31T13:29:16.492963Z  INFO darner_pc::render::card: PC renderer: the card: NVIDIA GeForce RTX 3060, 12113 MiB, driver 32.0.16.2147; Can { model: 66, binding: 3, tiles: 4, mesh: a, rays: c, barriers: true, in_place: true, barycentrics: true }
+2026-12-31T13:29:16.524672Z  INFO darner_pc::render::start: PC renderer: compiled pipelines are kept in C:\Users\<user>\Documents\Codex\2026-12-31\new-chat-2\LightingTest\smoke-cache\pipelines\pc; what Windows and the driver keep of them stays on
+2026-12-31T13:29:16.542504Z  INFO darner_pc::render::prepare: PC renderer: Windows keeps nothing for this driver
+2026-12-31T13:29:28.772441Z  INFO darner_pc::render::prepare: PC renderer: compiling before play: 0 of 115120 compiled in 0.2 minutes, 0 % of the work (0 ms expected, 0 on 10 threads), 0 of 115120 were there, 0 cannot be; 0 kept on disk; 0 found there (0 refused by the driver, 0 damaged), 0 written (0 MiB), 0 not
+2026-12-31T13:29:33.779977Z  INFO darner_pc::render::prepare: the game that wanted this is gone

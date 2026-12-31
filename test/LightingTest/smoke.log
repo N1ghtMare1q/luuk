@@ -1,0 +1,40 @@
+2026-12-31T13:29:10.128910Z  INFO darner_pc::start: the game's PC version, build dev
+2026-12-31T13:29:10.130512Z  INFO darner_pc::start: this version: v2026.12.27.01
+2026-12-31T13:29:10.132530Z  INFO darner_pc::start: the game's files: C:\games\by Decepticon\GTA.6.Recomp-InsaneRamZes\Game; the player's: C:\Users\<user>\Documents\Codex\2026-12-31\new-chat-2\LightingTest\smoke-data\7952987A; what can be made again: C:\Users\<user>\Documents\Codex\2026-12-31\new-chat-2\LightingTest\smoke-cache
+2026-12-31T13:29:10.134812Z  INFO darner_pc::start: the PC: AMD RYZEN 5 5500, 12 threads, 3600 MHz (2 sticks, 3333 MT/s); 15.8 GiB of memory, 7.3 free, 47.8 with the page file; Windows build 26300; Windows started 1 h 24 min ago
+2026-12-31T13:29:10.135699Z  INFO darner_pc::mods: mods: folders read: none is there
+2026-12-31T13:29:10.139624Z  INFO darner_pc::rows: the menu's ram_trim is driver-cache
+2026-12-31T13:29:10.154246Z  INFO darner_pc::start: a script's call on an object that is gone is answered (DARNER_SCRIPT_NULL=0: not)
+2026-12-31T13:29:10.154487Z  INFO darner_pc::start: a script's clean-up and a search without their data are answered (DARNER_SCRIPT_NULL=0: not)
+2026-12-31T13:29:10.253735Z  INFO darner_pc::system::faults: Windows' list of events: 2026-12-30T13:26:34Z nvlddmkm 153: Error occurred on GPUID: 100 (2 times in that minute)
+2026-12-31T13:29:10.253890Z  INFO darner_pc::system::faults: Windows' list of events: 2026-12-30T11:26:52Z nvlddmkm 153: Error occurred on GPUID: 100 (2 times in that minute)
+2026-12-31T13:29:10.254037Z  INFO darner_pc::system::faults: Windows' list of events: 2026-12-30T11:26:21Z nvlddmkm 13: Graphics Exception: ESR 0x5167b0=0x8060017 0x5167b4=0x4 0x5167a8=0xf812b60 0x5167ac=0x1104 (4 times in that minute)
+2026-12-31T13:29:10.254207Z  INFO darner_pc::system::faults: Windows' list of events: 2026-12-30T11:26:21Z nvlddmkm 13: Graphics SM Global Exception on (GPC 2, TPC 4, SM 1): Multiple Warp Errors (4 times in that minute)
+2026-12-31T13:29:10.254369Z  INFO darner_pc::system::faults: Windows' list of events: 2026-12-30T11:26:21Z nvlddmkm 13: Graphics SM Warp Exception on (GPC 2, TPC 4, SM 1): MMU Fault (4 times in that minute)
+2026-12-31T13:29:10.254588Z  INFO darner_pc::system::faults: Windows' list of events: 2026-12-30T00:30:56Z nvlddmkm 153: Error occurred on GPUID: 100 (2 times in that minute)
+2026-12-31T13:29:10.357943Z  INFO darner_pc::render::driver_profile: PC renderer: the driver's profile for this program is "Hustler", with 2048 MiB for its programs
+2026-12-31T13:29:10.358229Z  INFO darner_pc::render::driver_profile: PC renderer: the driver's own files of compiled programs: on; no limit
+2026-12-31T13:29:10.358486Z  INFO darner_pc::render::driver_profile: PC renderer: the driver's own hold on the frames: vertical sync off; no limit of its own
+2026-12-31T13:29:10.358725Z  INFO darner_pc::render::driver_profile: PC renderer: the driver's other settings for this program: textures: HIGH PERFORMANCE; Resizable BAR: nothing set
+2026-12-31T13:29:10.375164Z  INFO darner_pc::render::driver_profile: PC renderer: the driver keeps 2048 MiB for this program's programs
+2026-12-31T13:29:10.376018Z  INFO darner_pc::render::streamline: frame generation: Darner's own, not Streamline: DLSS frame generation was off at the start, and Streamline has to be there from the start on
+2026-12-31T13:29:10.962923Z  INFO darner_pc::render::card: PC renderer: the card: NVIDIA GeForce RTX 3060, 12113 MiB, driver 32.0.16.2147; Can { model: 66, binding: 3, tiles: 4, mesh: a, rays: c, barriers: true, in_place: true, barycentrics: true }
+2026-12-31T13:29:11.385784Z  INFO darner_pc::engine::threads: recording threads: 6 (index bytes [21] for the added ones), 100 setters reach each; async compute off
+2026-12-31T13:29:15.587751Z  INFO darner_pc::render::rr: Ray Reconstruction: to be had
+2026-12-31T13:29:15.588286Z  INFO darner_pc::render::generate: frame generation: none by DLSS here: it needs an RTX 40 or 50, and nothing is missing here. FSR's frame generation runs on this card
+2026-12-31T13:29:15.588543Z  INFO darner_pc::render::dlss: DLSS: ready (C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_e0595ebb0afe2bb9\_nvngx.dll; models: ["C:\\Users\\<user>\\AppData\\Local\\darner\\nvidia-sdk\\Streamline\\bin\\x64"])
+2026-12-31T13:29:15.605410Z  INFO darner_pc::render::generate: frame generation: FSR makes up to 1 for each of the engine's here (2x)
+2026-12-31T13:29:15.605623Z  INFO darner_pc::render::fsr: FSR: ready (C:\Users\<user>\AppData\Local\darner\amd-fidelityfx\amd_fidelityfx_loader_dx12.dll; versions: 3.1.6, 2.3.4; of frame generation: 3.1.6)
+2026-12-31T13:29:15.606386Z  INFO darner_pc::render::generate: frame generation: none by XeSS here: Intel's libxess_fg.dll and libxell.dll are not there (`darner get-xess` fetches them); looked for in: DARNER_XESS_PATH (not set), C:\Users\<user>\Documents\Codex\2026-12-31\new-chat-2\LightingTest\xess (beside the program: no such folder), C:\Users\<user>\AppData\Local\darner\intel-xess (what darner get-xess fetches: no such folder)
+2026-12-31T13:29:15.606727Z  INFO darner_pc::render::upscaler: upscaler: DLSS, the engine draws 1.000 of the output's width and height
+2026-12-31T13:29:15.609942Z  INFO darner_sound: sound: 23 places of the game's program are ours
+2026-12-31T13:29:15.612651Z  INFO darner_pc::engine::jobs: the engine: its workers look on before they sleep: [Look { micros: 30, at_once: 64 }]
+2026-12-31T13:29:15.614974Z  INFO darner_pc::engine::order: lighting priority experiment: true
+2026-12-31T13:29:15.615275Z  INFO darner_pc::engine::order: the engine: the longest recording jobs go first
+2026-12-31T13:29:15.625243Z  INFO darner_pc::engine::record_guard: hook: record guard on (DARNER_RECORD_GUARD=0 turns it off): placed at the type-0x1a pusher title+0x4e4e010; a push past 0xff00 live bytes drops the set's oldest records to 0x8000 and compacts it first
+2026-12-31T13:29:15.625576Z  INFO darner_pc::engine::record_room: record pool: a full pool is answered with the none record
+2026-12-31T13:29:15.625908Z  INFO darner_pc::engine::instance_list: hook: instance list guard on: room for 47500 records in 5500 batches
+2026-12-31T13:29:15.627729Z  INFO darner_pc::engine::rain: the engine: its rain is watched over enabled=false
+2026-12-31T13:29:15.627994Z  INFO darner_pc::engine: the engine: every change is in place
+2026-12-31T13:29:15.629540Z  WARN darner_pc::system::saves: the room left on C:\Users\<user>\Documents\Codex\2026-12-31\new-chat-2\LightingTest\smoke-cache\pipelines\pc is not known: Системе не удается найти указанный путь. (0x80070003)
+2026-12-31T13:29:18.810732Z  INFO darner_pc::render::prepare: PC renderer: 115120 of the engine's pipelines are not finished for this driver, these programs and this place: that is done before play

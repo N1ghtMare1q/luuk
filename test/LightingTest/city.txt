@@ -1,0 +1,6 @@
+go city -652.87 -182.82 2.39 180
+clock 12:00
+weather am_sunny
+ready 15
+wait 6
+measure city 24

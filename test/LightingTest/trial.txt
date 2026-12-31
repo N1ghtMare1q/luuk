@@ -1,0 +1,24 @@
+go city -652.87 -182.82 2.39 180
+clock 12:00
+weather am_sunny
+camera -652.87 -179.82 6.3 -8 180 55
+ready 15
+wait 5
+measure warm_stock 3
+measure stock_1 12
+measure warm_priority 3
+measure priority_2 12
+measure warm_worker 3
+measure worker_3 12
+measure warm_priority 3
+measure priority_4 12
+measure warm_worker 3
+measure worker_5 12
+measure warm_stock 3
+measure stock_6 12
+measure warm_worker 3
+measure worker_7 12
+measure warm_stock 3
+measure stock_8 12
+measure warm_priority 3
+measure priority_9 12

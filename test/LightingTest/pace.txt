@@ -1,0 +1,24 @@
+go city -652.87 -182.82 2.39 180
+clock 12:00
+weather am_sunny
+camera -652.87 -179.82 6.3 -8 180 55
+ready 15
+wait 5
+set reflex on
+measure warm_stock 4
+measure on_1 12
+set reflex off
+measure warm_stock 4
+measure off_2 12
+set reflex boost
+measure warm_stock 4
+measure boost_3 12
+set reflex off
+measure warm_stock 4
+measure off_4 12
+set reflex boost
+measure warm_stock 4
+measure boost_5 12
+set reflex on
+measure warm_stock 4
+measure on_6 12

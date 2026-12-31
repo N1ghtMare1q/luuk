@@ -1,0 +1,180 @@
+﻿[16:29:34.801] MFG_PROXY_UI application graphics import publication unavailable; dynamic gateways remain available
+[16:29:34.801] MFG_PROXY_UI armed mainGraphicsImports=0 graphicsProbes=0 nativeTableWrites=0
+[16:29:34.805] Session diagnostics (beta): every line carries local time; first-chance faults (8 distinct sites written as they happen) and unhandled exceptions are recorded with a stack; minidump C:\Users\http\Documents\Codex\2026-12-31\new-chat-2\LightingTest\RTXMFG-darner-D4C0390D70639D20.crash.dmp (the first GPU driver fault at first chance: .fault.dmp beside it); "Session end" closes a normal exit. A log that stops without it was ended abruptly (fail-fast, TerminateProcess or Task Manager, a hang, or power loss).
+[16:29:34.806] Session: process 11812 started 2026-12-31 16:29:34.023 local (UTC+02:00); log opened 0.8 s later
+[16:29:34.806] System: Windows 11 (10.0.26300.9278, 26H2), CPU AMD Ryzen 5 5500 with 12 logical processors, RAM 15.8 GB (11.5 GB free)
+[16:29:34.806] Display adapter: NVIDIA GeForce RTX 3060, driver 32.0.16.2147 (NVIDIA 621.47) dated 11-28-2026 by NVIDIA
+[16:29:34.806] Executable: C:\Users\http\Documents\Codex\2026-12-31\new-chat-2\LightingTest\darner.exe, file no version resource
+[16:29:34.806] Backend module: C:\Users\http\AppData\Local\darner\mfg\MFGUnlocker.dll, file 1.7.3.5, product "MFG Unlocker" 1.7.3
+[16:29:34.806] NGX_RESULT_LITE enabled=1 runtimeCreateLimit=16 providerEntryLimit=16 providerResults=entry-only newHooks=0 DRED=0
+[16:29:34.805] MFG_PROXY_UI application graphics import publication unavailable; dynamic gateways remain available
+[16:29:34.805] MFG_PROXY_UI armed mainGraphicsImports=0 graphicsProbes=0 nativeTableWrites=0
+[16:29:34.860] RTX 30 DLSS-G declaration: armed=1 gpuArchitecture=0x170 implementation=0x6 nvapiRedirected=0x0
+[16:29:34.882] Ampere DLSS-G OTA selection: version=310.9.16 nvidiaSigned=1 nativeProviderPinned=0 examined=1 signatureRejections=0 scanLimited=0 selected=C:\ProgramData\NVIDIA\NGX\models\dlssg\versions\20318480\files\160_E658700.bin; fallback=original native load
+[16:29:34.882] Streamline NGX resolver discovery installed: C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.interposer.dll
+[16:29:34.900] Streamline slUpgradeInterface entry detour: installed=1 current=1 method=relocated failure=0 targetRva=0x8120 path=C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.interposer.dll
+[16:29:34.918] Streamline slSetD3DDevice entry detour: installed=1 current=1 method=relocated failure=0 targetRva=0x7CE0 path=C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.interposer.dll
+[16:29:34.935] Streamline slShutdown entry detour: installed=1 current=1 method=relocated failure=0 targetRva=0x7100 path=C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.interposer.dll
+[16:29:34.953] Streamline slSetVulkanInfo entry detour (RTX 30 Vulkan startup): installed=1 current=1 method=relocated failure=0 targetRva=0x7C70 path=C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.interposer.dll
+[16:29:34.972] Streamline vkCreateDevice entry detour (RTX 30 Vulkan startup): installed=1 current=1 method=relocated failure=0 targetRva=0x32170 path=C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.interposer.dll
+[16:29:34.972] Streamline loader-return discovery installed: C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.interposer.dll
+[16:29:35.009] Initial control: mode=follow multiplier=2x dynamicTarget=0 FPS dynamicExperimental56=0 generatedOnlyDebug=0 intervalLogging=0; config: C:\Users\http\Documents\Codex\2026-12-31\new-chat-2\LightingTest\RTXMFG-Universal.json
+[16:29:35.009] Patch worker started for PID 11812
+[16:29:35.009] Diagnostics reused per executable: log=C:\Users\http\Documents\Codex\2026-12-31\new-chat-2\LightingTest\RTXMFG-darner-D4C0390D70639D20.log status=C:\Users\http\Documents\Codex\2026-12-31\new-chat-2\LightingTest\RTXMFG-Universal.status.json processBirth=134432009740231643 executable=C:\Users\http\Documents\Codex\2026-12-31\new-chat-2\LightingTest\darner.exe
+[16:29:35.009] Diagnostic files: runtime log on ([Diagnostics] Logging=0 in RTX40MFG-UI.ini: off), status file every 30 s and on changes (RTXMFG_DIAGNOSTIC_STATUS_HEARTBEAT=1: every second), interval trace off (RTXMFG_DIAGNOSTIC_INTERVAL_TRACE=1)
+[16:29:35.009] RTXMFG build=1.7.3 source=v1.5-flipmeter-20261006 base=intel6.6+optiscaler.1+ring2.3+dltb.2+slhost.1+flipmeter.18+hairdiscovery.1.4.2+reflexfg.2+capture.2+optixell.1+optiout.1+optipace.1+model2x.1+mvfill.1+uioff.1+uistable.1+mfgport.1+hudmatch.1+optiport.1+optcapture.1+optiportdefault.1+xefgdiscovery.1+slrestart.1+nvapipin.1+modeltoggle.1+uirefresh.1+noport.1+optiredirect.1+reflexport.1+portback.1+optionly.1+delayload.1+rtx30.3+xellungated.1+specialk.1a+themidaimports.1+modelchoice.1+xefgmodel.1+splat.2+scenechange.1+xellinput.1+rtx30sl2732.1+mfgunlocker.1+presetc.3+rtx30presetc.1+rtx30stable.1+rtx30ota.1+cudawrapped.2+l10n.8+pin.4+turing.1+sm120.1+unet.1+nvlist.1+rtx30nvapi.1+rtx30buffers.1+gpuname.1+arcnative.3+rtx30flip.2+cudaowner.1+dredtable.1+optidlssg.1+xefgflipmeter.2+releaseleak.1+flipkey.1+cap6.1+optirtx30.1+livepreset.2+routegen.1+hitch.1+xefg134.1+rtx30vulkan.1+vkholes.1+vkvsync.1+vkfps.1+srpreset.1+srpreset.2+srpreset.3+srpreset.4+seam.1+scene.1+logpath.1+rtx20dlssg.1+slinitloop.1+lean160.1+xefgrace.1+latency.1+livepresetall.1+rtx50.1+slinitfg.1+slinitfg.2+psorefused.1+ring2.4+flipqueue.2+vsync.1+coupled.1+wine.1+follow.1+prodtarget.1+menucap.1+vkpreset.1+vsync.2+gatepass.1+vkxefg.1+vkxefg.2+vkxefg.3+vkxefg.4+vkxefg.5+hostgate.1+menu16.1+amdkeep.1+rtx30presetstatus.1+vkswapext.1+presentqueue.1+lockin.1+logkeep.1+amdflip.1+amdqueue.1+presenterlead.1+cudafault.1+mailbox.1+stallguard.1+reflexgate.1+slinitfg.3+dlaalabel.1+crashhost.1+ngxforward.1+vkreflex.1+amdcount.1+hdrpq.1+amdlog.1+amdqueue.2+amdqueue.3+heldrate.1+dlss5.1+dlss5queue.1+dlss5tab.1+dlss5inputs.1+dlss5present.1+dlss5layout.1+dlss5auto.1+dlss5autolabel.1+dlss5rgbamv.1+dlss5unwrap.2+dlss5optiui.1+dlss5optichain.2+dlss5optikey.1+dlss5compare.5+dlss5unwrap.3+dlss5inputs.2+vkdlss5.1+xefgmenu.1+dlss5boost.1+dlss5boost.2+dlss5boost.3+dlss5boost.4+dlss5dots.1+diag171.1+ringcap.1+xemfgsa.1+xemfgsa.2+xemfgsa.3+xemfgsa.4+xemfgsa.5+xemfgsa.6+dlss5adv.1+hairshade.1+hairtrans.3+hairbounce.1+hairalbedo.1+hairtrans.4+hairrefl.1+hairdebug.1+hairstencil.1+hairfold.1+dlss5halfrate.1+dlss5gate.1+vkstages.1+xemfghint.1+underlinetabs.1+halfrateoff.1+firstready.1+interopmenu.3+halfgrid.1+menupoll.1+autoscale.1+autoscale.2+outputwait.1+menufallback.1+dlss5owner.1+runtimesearch.1+startwatch.1+seamstats.1+dlss5cost.1+dx11note.1+faultalive.1+exposureoff.1+amd6x.1+bimodal.1+hdrbridge.1+optiuirevert.1+deepheld.1+smallchain.1+factoryhook.1+smallchain.2+flipkeyoff.1+optimenu.1+admitoffmin.1+dlss5noratio.1+menutab.2+menumouse.1+sapacing.2+admitoff.1+oldruntime.1+nvpresent.1+keybinds.2+debloat.1+debloat.2+slim.1+keybinds.3+winemenu.1+menunotes.1+menuout.1+dlssgtab.1+dlssgtab.2+nrouter.1+optinr.1+menuout.2+nrnames.1+dx11nr.1+nrscale.1+latency.2+pacelock.1+idanchor.1+tabdefault.1+clstate.1+latmon.1+xemfglive.1+latmon.2+latmon.3+xemfglive.2+latmon.4+xemfglive.3+xemfglive.4+xemfglive.6+autorect.1+autofps.1+xemfglive.7+xemfglive.8+xemfglive.9+keyrelease.1+pluginabi.1+diskwrites.1+diskwrites.2+diskwrites.3+pacerfix.3+vmemlog.1+privboot.1+heldprobe.1+wrapbuffers.1+metergate.1+hosthandle.1+rejectlog.1+winequeue.1+rejectlog.2+sleepsight.1+optisleep.1+sdkscan.1+optispace.1+dispoll.1+rtxhair.1+rtxhair.2+rtxhair.3+rtxhair.4+rtxhair.5+rtxhair.6+vkprov.1+vkprov.2+vkprov.3+vkprov.4+hairauto.1+nulltoken.1+discordfix.1+hudlatch.1+portstatus.1+pacediag.1+dlss5presets.1+dlss5presets.2+dlss5tab.1+ngxprov.1+fg95prov.1+vkhair.1+apisetgpa.1+beta2fix.1+ngxrect.1+rtx30ngx.1+ghfix.1+vkhairchain.1+ngxcuda.1+ngxcuda.2+hairmem.2+sl212direct.1+beta3fix.1+pluginprov.2+gatehold.1+xmxdefault.1+hostport.1+slim.2+sl1pass.1+dlss5mips.1+dlss5finite.1+cowtwin.1+cudaheld.1+provkey.1+slprov.1+genswap.1+genswap.2+slshutdown.1+nolzma.1+takeover.1+slshutdown.2+psocache.1+compat.1+genswap30.1+beta2fix.1+hairmenu.1+rtx30optimax.1+rulocale.1+dsretry.1+gpuname.1+vkintermediary.1+witcherlist.1+xemfgcount.1+rtx30ota.1+witcher502.1+discordfix.1+diag.1 outputPullMask=1 occupancyHint=0 uiInputs=framed-observations uiRecomposition=game-managed
+[16:29:35.009] OUTPUT_PULL_MASK startup attempted=0 ready=0 published=0 failure=0 publicationAttempted=0 replacementWasVisible=0 unsafePublication=0 requiresRestart=0 firstCreate=0 mayPredate=1 earlyInit=0 sourceSha256= selectedSha256=
+[16:29:35.009] NVIDIA compatibility profile: resolved=1 status=0 profile=hustler tier=unknown manifestEntries=414 fetched=2026-11-22 sha256=600FAF87372D8AEC47BDE823079C54C789AD0A20D8993BE81A1233BB6F2BA69A
+[16:29:35.009] Early DLL notification registered: 1
+[16:29:35.009] Streamline slInit control path: entryCurrent=1 iatFallback=0 resolverDiscovery=0 calls=0
+[16:29:35.009] Main-executable GetProcAddress hook: route=none
+[16:29:35.009] Streamline feature-function interception installed: 0
+[16:29:35.009] Streamline D3D device interception installed: 0
+[16:29:35.009] Streamline Vulkan info interception installed: 0
+[16:29:35.009] Streamline slInit call=1 sdkVersion=0x2000E0010FEDC flagsBefore=0xA7 flagsAfter=0xAF ngxOtaAllowed=1 downloadedStreamlinePlugins=0 loaderDiscovery=1 fullOtaRequested=0 fullOtaEligible=0 profile=hustler nvidiaTier=unknown hostVersion=2.14.16.0 providerPreflight=0 fullOtaReason=rtx30-provider-ota selectedGpu=0 earlyGpu=2 nvapiGpuCount=1 nvapiArchitecture=0x170 nativeStreamlinePinned=0 clStateTracking=no-dlss5
+[16:29:35.009] Streamline UI tag interception installed: 0
+[16:29:35.017] Streamline slInit entry detour: installed=1 current=1 cachedPointersCovered=1 failure=0 targetRva=0x6D40 path=C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.interposer.dll
+[16:29:35.017] Loaded-module discovery initialized: ready=0 route=pending wrappers=0/0 ngx=0/0
+[16:29:34.823] MFG_PROXY_UI interposer-entry prepared symbol=CreateDXGIFactory caller=main-executable entryRva=0x27E80 exportWrites=0 nativeTableWrites=0
+[16:29:34.841] MFG_PROXY_UI interposer-entry prepared symbol=CreateDXGIFactory1 caller=main-executable entryRva=0x27ED0 exportWrites=0 nativeTableWrites=0
+[16:29:34.858] MFG_PROXY_UI interposer-entry prepared symbol=CreateDXGIFactory2 caller=main-executable entryRva=0x27F20 exportWrites=0 nativeTableWrites=0
+[16:29:34.858] MFG_PROXY_UI interposer-entry host=rejected caller=slInit path=C:\Users\http\Documents\Codex\2026-12-31\new-chat-2\LightingTest\darner_native.dll
+[16:29:35.012] MFG_PROXY_UI renderer-imports result=armed imports=3 published=3 rollbackVerified=1 path=C:\Users\http\Documents\Codex\2026-12-31\new-chat-2\LightingTest\darner_native.dll
+[16:29:35.017] Worker start-up: XeSS route
+[16:29:35.037] XESS {"stage":"asi_start","route":"universal_sdk","asi_sha256":"ae31d1d40ad47c017e7a61c94b40ee828475ebc544bf4a84711c70b7fa46db7c"}
+[16:29:35.037] XESS {"stage":"sdk_route_requires_optiscaler","optiscaler":false,"native_xefg":"untouched"}
+[16:29:35.037] Worker start-up: XeSS route started
+[16:29:35.037] Worker start-up: Reflex discovery
+[16:29:35.037] Worker start-up: presentation policy
+[16:29:35.038] Worker start-up: bridge status
+[16:29:35.038] Worker start-up: watching the control file
+[16:29:35.038] State: route=pending ready=0 routeFailure=1 control=follow 2x gameFG=0 appliedFG=0 restart=0
+[16:29:35.207] Streamline loader-return discovery installed: C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.common.dll
+[16:29:35.207] Streamline NGX resolver discovery installed: C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.common.dll
+[16:29:35.216] Loaded module: wrapperExport=1 wrapperCandidate=0 wrapperPatched=0 wrapperCompiledMaximum=0 ngxExport=0 d3d12=0 vulkan=0 ngxCandidate=0 ngxPatched=0 midpointPatched=0 ngxRuntimeExport=0 runtimeD3D12=0 runtimeVulkan=0 path=C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.common.dll
+[16:29:35.235] Streamline loader-return discovery installed: C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.dlss.dll
+[16:29:35.235] Streamline NGX resolver discovery installed: C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.dlss.dll
+[16:29:35.235] Loaded module: wrapperExport=1 wrapperCandidate=0 wrapperPatched=0 wrapperCompiledMaximum=0 ngxExport=0 d3d12=0 vulkan=0 ngxCandidate=0 ngxPatched=0 midpointPatched=0 ngxRuntimeExport=0 runtimeD3D12=0 runtimeVulkan=0 path=C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.dlss.dll
+[16:29:35.146] XESS {"stage":"d3d12_ready","pair_installed":false}
+[16:29:35.296] Streamline loader-return discovery installed: C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_e0595ebb0afe2bb9\_nvngx.dll
+[16:29:35.296] Streamline NGX resolver discovery installed: C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_e0595ebb0afe2bb9\_nvngx.dll
+[16:29:35.296] Ampere NGX interface: driverOwned=1 role=verified-runtime; architecture gates follow the DLSS-G declaration path=C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_e0595ebb0afe2bb9\_nvngx.dll
+[16:29:35.375] DLSS 5 DirectX 11 route: NGX runtime D3D11 entries hooked=1
+[16:29:35.426] NGX Vulkan NVSDK_NGX_VULKAN_CreateFeature entry detour: installed=1 current=1 cachedPointersCovered=1 method=relocated failure=0 targetRva=0xE3D0 path=C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_e0595ebb0afe2bb9\_nvngx.dll
+[16:29:35.439] NGX Vulkan NVSDK_NGX_VULKAN_CreateFeature1 entry detour: installed=1 current=1 cachedPointersCovered=1 method=relocated failure=0 targetRva=0xE4E0 path=C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_e0595ebb0afe2bb9\_nvngx.dll
+[16:29:35.452] NGX Vulkan EvaluateFeature entry detour: installed=1 current=1 cachedPointersCovered=1 method=relocated failure=0 targetRva=0xE680 path=C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_e0595ebb0afe2bb9\_nvngx.dll
+[16:29:35.464] NGX Vulkan adapter entry NVSDK_NGX_VULKAN_Init: installed=1 current=1 method=relocated failure=0 targetRva=0xD8D0 path=C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_e0595ebb0afe2bb9\_nvngx.dll
+[16:29:35.476] NGX Vulkan adapter entry NVSDK_NGX_VULKAN_Init_Ext: installed=1 current=1 method=relocated failure=0 targetRva=0xDA30 path=C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_e0595ebb0afe2bb9\_nvngx.dll
+[16:29:35.493] NGX Vulkan adapter entry NVSDK_NGX_VULKAN_Init_Ext2: installed=1 current=1 method=relocated failure=0 targetRva=0xDBA0 path=C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_e0595ebb0afe2bb9\_nvngx.dll
+[16:29:35.506] NGX Vulkan adapter entry NVSDK_NGX_VULKAN_Init_ProjectID: installed=1 current=1 method=relocated failure=0 targetRva=0xDD40 path=C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_e0595ebb0afe2bb9\_nvngx.dll
+[16:29:35.518] NGX Vulkan adapter entry NVSDK_NGX_VULKAN_Init_ProjectID_Ext: installed=1 current=1 method=relocated failure=0 targetRva=0xDF10 path=C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_e0595ebb0afe2bb9\_nvngx.dll
+[16:29:35.518] Loaded module: wrapperExport=0 wrapperCandidate=0 wrapperPatched=0 wrapperCompiledMaximum=0 ngxExport=0 d3d12=1 vulkan=1 ngxCandidate=0 ngxPatched=0 midpointPatched=0 ngxRuntimeExport=1 runtimeD3D12=1 runtimeVulkan=1 path=C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_e0595ebb0afe2bb9\_nvngx.dll
+[16:29:36.222] Ampere DLSS-G provider selection: verified=1 error=0 requested=C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64/nvngx_dlssg.dll selected=C:\ProgramData\NVIDIA\NGX\models\dlssg\versions\20318480\files\160_E658700.bin
+[16:29:36.222] Ampere DLSS-G architecture declaration: outcome=already-declared vulkanRequirements=already-declared path=C:\ProgramData\NVIDIA\NGX\models\dlssg\versions\20318480\files\160_E658700.bin
+[16:29:36.292] NGX Vulkan NVSDK_NGX_VULKAN_CreateFeature entry detour: installed=1 current=1 cachedPointersCovered=1 method=relocated failure=0 targetRva=0x17CB0 path=C:\ProgramData\NVIDIA\NGX\models\dlssg\versions\20318480\files\160_E658700.bin
+[16:29:36.305] NGX Vulkan NVSDK_NGX_VULKAN_CreateFeature1 entry detour: installed=1 current=1 cachedPointersCovered=1 method=relocated failure=0 targetRva=0x17E00 path=C:\ProgramData\NVIDIA\NGX\models\dlssg\versions\20318480\files\160_E658700.bin
+[16:29:36.319] NGX Vulkan EvaluateFeature entry detour: installed=1 current=1 cachedPointersCovered=1 method=relocated failure=0 targetRva=0x17FC0 path=C:\ProgramData\NVIDIA\NGX\models\dlssg\versions\20318480\files\160_E658700.bin
+[16:29:36.333] NGX Vulkan adapter entry NVSDK_NGX_VULKAN_Init_Ext: installed=1 current=1 method=relocated failure=0 targetRva=0x18340 path=C:\ProgramData\NVIDIA\NGX\models\dlssg\versions\20318480\files\160_E658700.bin
+[16:29:36.346] NGX Vulkan adapter entry NVSDK_NGX_VULKAN_Init_Ext2: installed=1 current=1 method=relocated failure=0 targetRva=0x18530 path=C:\ProgramData\NVIDIA\NGX\models\dlssg\versions\20318480\files\160_E658700.bin
+[16:29:36.347] DLSS-G cached preset reader: installed=0 failure=0 targetRva=0x0 path=C:\ProgramData\NVIDIA\NGX\models\dlssg\versions\20318480\files\160_E658700.bin
+[16:29:36.347] Loaded module: wrapperExport=0 wrapperCandidate=0 wrapperPatched=0 wrapperCompiledMaximum=0 ngxExport=1 d3d12=1 vulkan=1 ngxCandidate=1 ngxPatched=0 midpointPatched=0 ngxRuntimeExport=0 runtimeD3D12=0 runtimeVulkan=0 path=C:\ProgramData\NVIDIA\NGX\models\dlssg\versions\20318480\files\160_E658700.bin
+[16:29:36.347] Hook and proxy modules: none
+[16:29:37.543] Ampere flip metering path: on ([Compatibility] Rtx30FlipMetering not set, default used in C:\Users\http\Documents\Codex\2026-12-31\new-chat-2\LightingTest\RTX40MFG-UI.ini); the DLSS-G wrapper may use flip-metering presentation
+[16:29:37.543] Ampere DLSS-G wrapper NVAPI view: flip metering forwarded (SetFlipConfig observed) through resolver discovery: C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.dlss_g.dll
+[16:29:37.543] Streamline loader-return discovery installed: C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.dlss_g.dll
+[16:29:37.543] Streamline NGX resolver discovery installed: C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.dlss_g.dll
+[16:29:37.543] Ampere DLSS-G wrapper NVAPI view route: resolverHook=1 path=C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.dlss_g.dll
+[16:29:37.543] Loaded module: wrapperExport=1 wrapperCandidate=1 wrapperPatched=0 wrapperCompiledMaximum=5 ngxExport=0 d3d12=0 vulkan=0 ngxCandidate=0 ngxPatched=0 midpointPatched=0 ngxRuntimeExport=0 runtimeD3D12=0 runtimeVulkan=0 path=C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.dlss_g.dll
+[16:29:37.548] Ampere FG requirements (d3d12, slInit): result=0x00000001 featureSupported=0 minArchitecture=0x170 scoped=1 native=0 conflict=0 adapter=1 fatal=0 providerReady=0 answer=supported-for-adapter identifierType=1 engineType=0 projectIdLength=36 projectIdGuid=1 engineVersion=1
+[16:29:37.560] Streamline loader-return discovery installed: C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.pcl.dll
+[16:29:37.560] Streamline NGX resolver discovery installed: C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.pcl.dll
+[16:29:37.560] Loaded module: wrapperExport=1 wrapperCandidate=0 wrapperPatched=0 wrapperCompiledMaximum=0 ngxExport=0 d3d12=0 vulkan=0 ngxCandidate=0 ngxPatched=0 midpointPatched=0 ngxRuntimeExport=0 runtimeD3D12=0 runtimeVulkan=0 path=C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.pcl.dll
+[16:29:37.572] Streamline loader-return discovery installed: C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.reflex.dll
+[16:29:37.573] Streamline NGX resolver discovery installed: C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.reflex.dll
+[16:29:37.573] Loaded module: wrapperExport=1 wrapperCandidate=0 wrapperPatched=0 wrapperCompiledMaximum=0 ngxExport=0 d3d12=0 vulkan=0 ngxCandidate=0 ngxPatched=0 midpointPatched=0 ngxRuntimeExport=0 runtimeD3D12=0 runtimeVulkan=0 path=C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.reflex.dll
+[16:29:37.573] Streamline slInit original result=0 call=1
+[16:29:37.542] XESS {"stage":"streamline_provider_route","loaded":true}
+[16:29:37.596] Ampere DLSS-G wrapper NVAPI view route: resolverHook=1 path=C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.dlss_g.dll
+[16:29:37.608] Ampere DLSS-G wrapper NVAPI view route: resolverHook=1 path=C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.dlss_g.dll
+[16:29:37.726] Ampere DLSS-G wrapper NVAPI view route: resolverHook=1 path=C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.dlss_g.dll
+[16:29:37.846] Ampere DLSS-G wrapper NVAPI view route: resolverHook=1 path=C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.dlss_g.dll
+[16:29:37.965] Ampere DLSS-G wrapper NVAPI view route: resolverHook=1 path=C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.dlss_g.dll
+[16:29:38.101] Streamline plug-in retention allowed at slSetD3DDevice (slInit calls=1)
+[16:29:38.115] D157 D3D12 adapter verification: luid=0x00000000000097CA capability=8.6 verified=0
+[16:29:38.115] RTX 50 D3D12 adapter verification: luid=0x00000000000097CA capability=8.6 verified=0
+[16:29:38.115] Ampere D3D12 adapter verification: luid=0x00000000000097CA capability=8.6 verified=1 unloggedRepeats=0
+[16:29:38.116] Unified GPU selection: family=Ampere (SM86) adapterLuid=0x00000000000097CA
+[16:29:38.121] Ampere provider candidate: version=310.9.16 versionRead=1 eligible=1 generation=436 path=C:\ProgramData\NVIDIA\NGX\models\dlssg\versions\20318480\files\160_E658700.bin
+[16:29:38.126] Ampere FG preset discovery: 2 decoded call sites share one reader at RVA 0x14000
+[16:29:38.145] Ampere FG preset query hook installed; selection is fixed at the first query; driver profiles unchanged
+[16:29:38.265] Translated auxiliary font published: SM86 native bytes=3832 sourceBytes=6752 RVA=0x711640; shared CUDA preflight and publication transaction
+[16:29:38.265] Translated SM86 program published: 26 native slots, variable temporal positions; cache=1; table RVA=0x64D3C0; registration RVA=0x64500
+[16:29:38.330] Ampere FG preset live switch: configuration reset available (module=00007FFFA83C0000 generation=436, 78 ms)
+[16:29:38.355] Ampere MFG wrapper allocation layout recognized; waiting for early capability bootstrap and actual buffers
+[16:29:38.356] Ampere DLSS-G wrapper NVAPI view route: resolverHook=1 path=C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.dlss_g.dll
+[16:29:38.377] DLSS-G wrapper route generation=775 public=1/1 (hotpatch/relocated) internalFallback=0/0 (unavailable/unavailable) release=0 (unavailable) active=0 path=C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.dlss_g.dll
+[16:29:38.417] Ampere DLSS-G wrapper NVAPI view route: resolverHook=1 path=C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.dlss_g.dll
+[16:29:38.417] DLSS-G wrapper route generation=775 public=1/1 (hotpatch/relocated) internalFallback=0/0 (unavailable/unavailable) release=0 (unavailable) active=0 path=C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.dlss_g.dll
+[16:29:40.041] DLSS SR provider DRS preset read: result=-160 driver=none selection=game/driver answer=driver's fixedByDriver=0 runtimeOverride=0
+[16:29:40.460] Ampere DLSS-G wrapper NVAPI view route: resolverHook=1 path=C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.dlss_g.dll
+[16:29:40.460] DLSS-G wrapper route generation=775 public=1/1 (hotpatch/relocated) internalFallback=0/0 (unavailable/unavailable) release=0 (unavailable) active=0 path=C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.dlss_g.dll
+[16:29:40.865] DLSS RR provider DRS preset read: result=-160 driver=none selection=game/driver answer=driver's fixedByDriver=0 runtimeOverride=0
+[16:29:40.872] Ampere MFG capability bootstrap: nativeGet=0x00000001 nativeMax=1 startupMax=5; allocation still required at Create
+[16:29:41.072] Ampere DLSS-G wrapper NVAPI view route: resolverHook=1 path=C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.dlss_g.dll
+[16:29:41.072] DLSS-G wrapper route generation=775 public=1/1 (hotpatch/relocated) internalFallback=0/0 (unavailable/unavailable) release=0 (unavailable) active=0 path=C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.dlss_g.dll
+[16:29:41.073] Ampere startup complete; temporary gates restored; MFG program prepared
+[16:29:41.073] Streamline slUpgradeInterface call=1 result=0 ownedInput=0 caller=darner_native.dll+0x21A76F input={000001E485702870 d3d12-device ours=0 queryInterface=D3D12Core.dll+0x16110} output={000001E5151F9D20 d3d12-device ours=0 queryInterface=sl.interposer.dll+0x252C0}
+[16:29:41.074] Ampere DLSS-G wrapper NVAPI view route: resolverHook=1 path=C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.dlss_g.dll
+[16:29:41.074] DLSS-G wrapper route generation=775 public=1/1 (hotpatch/relocated) internalFallback=0/0 (unavailable/unavailable) release=0 (unavailable) active=0 path=C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.dlss_g.dll
+[16:29:41.164] Reflex FPS limit plug-in hooked: version 2.14.16.0 path=C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.reflex.dll
+[16:29:41.272] Ampere DLSS-G wrapper NVAPI view route: resolverHook=1 path=C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.dlss_g.dll
+[16:29:41.273] DLSS-G wrapper route generation=775 public=1/1 (hotpatch/relocated) internalFallback=0/0 (unavailable/unavailable) release=0 (unavailable) active=0 path=C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.dlss_g.dll
+[16:29:41.264] Latency monitor: state=1 frames=0 widened=0 mean=0.0 ms 1%high=0.0 ms real=0.0 ms game=0.0 fg=0.0 display=0.0 ms exact=0/1000 measured=0 no_start=0 no_flip=0 no_outputs=0 implausible=0 (before_start=0 before_present=0 too_long=0) clamped=0 between=0 inferred=0 unassigned=0 overwritten=0 resyncs=0
+[16:29:41.475] Ampere flip metering forwarded to the DLSS-G wrapper: dispatchers=1 forwarded=2 observing=1; repeated outputs are admitted only while SetFlipConfig reports metering
+[16:29:41.475] Hook and proxy modules: nvspcap64.dll
+[16:29:41.519] MFG_PROXY_UI factory gateway first call api=CreateDXGIFactory1 entry=dxgi.dll caller=darner_native.dll+0x27470F
+[16:29:41.519] MFG_PROXY_UI factory beneath Streamline skipped: the factory returned is not Streamline's proxy at dxgi.dll+0x447C0; the menu stays on the game's frames
+[16:29:41.519] MFG_PROXY_UI state=active boundary=real-factory-return nativeTableWrites=0
+[16:29:41.545] MFG_PROXY_UI factory beneath Streamline skipped: the factory returned is not Streamline's proxy at dxgi.dll+0x447C0; the menu stays on the game's frames
+[16:29:41.547] MFG_PROXY_UI factory beneath Streamline skipped: the factory returned is not Streamline's proxy at dxgi.dll+0x447C0; the menu stays on the game's frames
+[16:29:41.582] Ampere DLSS-G wrapper NVAPI view route: resolverHook=1 path=C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.dlss_g.dll
+[16:29:41.582] DLSS-G wrapper route generation=775 public=1/1 (hotpatch/relocated) internalFallback=0/0 (unavailable/unavailable) release=0 (unavailable) active=0 path=C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.dlss_g.dll
+[16:29:41.627] MFG_PROXY_UI factory gateway first call api=CreateDXGIFactory2 entry=dxgi.dll caller=darner_native.dll+0x2258E9
+[16:29:42.092] Ampere DLSS-G wrapper NVAPI view route: resolverHook=1 path=C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.dlss_g.dll
+[16:29:42.092] DLSS-G wrapper route generation=775 public=1/1 (hotpatch/relocated) internalFallback=0/0 (unavailable/unavailable) release=0 (unavailable) active=0 path=C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.dlss_g.dll
+[16:29:42.204] Ampere DLSS-G wrapper NVAPI view route: resolverHook=1 path=C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.dlss_g.dll
+[16:29:42.204] DLSS-G wrapper route generation=775 public=1/1 (hotpatch/relocated) internalFallback=0/0 (unavailable/unavailable) release=0 (unavailable) active=0 path=C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.dlss_g.dll
+[16:29:42.418] Ampere DLSS-G wrapper NVAPI view route: resolverHook=1 path=C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.dlss_g.dll
+[16:29:42.418] DLSS-G wrapper route generation=775 public=1/1 (hotpatch/relocated) internalFallback=0/0 (unavailable/unavailable) release=0 (unavailable) active=0 path=C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.dlss_g.dll
+[16:29:43.039] Ampere DLSS-G wrapper NVAPI view route: resolverHook=1 path=C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.dlss_g.dll
+[16:29:43.039] DLSS-G wrapper route generation=775 public=1/1 (hotpatch/relocated) internalFallback=0/0 (unavailable/unavailable) release=0 (unavailable) active=0 path=C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.dlss_g.dll
+[16:29:43.155] Ampere DLSS-G wrapper NVAPI view route: resolverHook=1 path=C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.dlss_g.dll
+[16:29:43.155] DLSS-G wrapper route generation=775 public=1/1 (hotpatch/relocated) internalFallback=0/0 (unavailable/unavailable) release=0 (unavailable) active=0 path=C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.dlss_g.dll
+[16:29:43.273] Ampere DLSS-G wrapper NVAPI view route: resolverHook=1 path=C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.dlss_g.dll
+[16:29:43.273] DLSS-G wrapper route generation=775 public=1/1 (hotpatch/relocated) internalFallback=0/0 (unavailable/unavailable) release=0 (unavailable) active=0 path=C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.dlss_g.dll
+[16:29:43.503] Streamline slUpgradeInterface call=2 result=0 ownedInput=1 caller=darner_native.dll+0x26A854 input={000001E51E8E0030 factory ours=1 queryInterface=MFGUnlocker.dll+0x132C90} output={000001E51DAF6520 factory ours=1 queryInterface=sl.interposer.dll+0x28810}
+[16:29:43.550] MFG_PROXY_UI swapchain creation 1: method=CreateSwapChainForHwnd hr=0x00000000 outer=1 caller=sl.dlss_g.dll+0x6756C factoryBelow={000001E5756FFA70 factory ours=0 queryInterface=dxgi.dll+0x447C0} chain={000001E56E56C400 swapchain ours=0 queryInterface=dxgi.dll+0x33CC0}
+[16:29:43.550] MFG_PROXY_UI executable import directory unreadable; menu input from window messages only
+[16:29:43.550] MFG_PROXY_UI input ready imports=0
+[16:29:43.552] MFG_PROXY_UI renderer registered layer=creation-return buffers=layer-local index=layer-local queue=creation-argument device=matched
+[16:29:43.552] MFG_PROXY_UI swapchain proxy attached after existing creation chain completed; nativeTableWrites=0
+[16:29:43.641] MFG_STATUS_UI fresh snapshot source=process-memory
+[16:29:43.698] Ampere DLSS-G wrapper NVAPI view route: resolverHook=1 path=C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.dlss_g.dll
+[16:29:43.698] DLSS-G wrapper route generation=775 public=1/1 (hotpatch/relocated) internalFallback=0/0 (unavailable/unavailable) release=0 (unavailable) active=0 path=C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.dlss_g.dll
+[16:29:43.688] UI language ru-RU: font ready (UI font)
+[16:29:43.837] Streamline slUpgradeInterface call=3 result=0 ownedInput=1 caller=darner_native.dll+0x26A854 input={000001E51E8F8D70 factory ours=1 queryInterface=MFGUnlocker.dll+0x132C90} output={000001E575CEF8C0 factory ours=1 queryInterface=sl.interposer.dll+0x28810}
+[16:29:43.842] Ampere DLSS-G wrapper NVAPI view route: resolverHook=1 path=C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.dlss_g.dll
+[16:29:43.842] DLSS-G wrapper route generation=775 public=1/1 (hotpatch/relocated) internalFallback=0/0 (unavailable/unavailable) release=0 (unavailable) active=0 path=C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.dlss_g.dll
+[16:29:43.895] MFG_PROXY_UI swapchain creation 2: method=CreateSwapChainForHwnd hr=0x00000000 outer=1 caller=sl.dlss_g.dll+0x6756C factoryBelow={000001E5756FDF50 factory ours=0 queryInterface=dxgi.dll+0x447C0} chain={000001E575F33570 swapchain ours=0 queryInterface=dxgi.dll+0x33CC0}
+[16:29:43.898] MFG_PROXY_UI renderer registered layer=creation-return buffers=layer-local index=layer-local queue=creation-argument device=matched
+[16:29:43.898] MFG_PROXY_UI swapchain proxy attached after existing creation chain completed; nativeTableWrites=0
+[16:29:43.984] Ampere DLSS-G wrapper NVAPI view route: resolverHook=1 path=C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.dlss_g.dll
+[16:29:43.984] DLSS-G wrapper route generation=775 public=1/1 (hotpatch/relocated) internalFallback=0/0 (unavailable/unavailable) release=0 (unavailable) active=0 path=C:\Users\http\AppData\Local\darner\nvidia-sdk\Streamline\bin\x64\sl.dlss_g.dll
+[16:29:43.985] UI language ru-RU: font ready (UI font)
+[16:30:26.701] DLSS RR Create: result=0x00000001 handle=000001E4220B95B0 render=1280x720 output=1920x1080 quality=2 gameHint=default selection=game/driver fixedByDriver=0 api=d3d12
+[16:30:39.806] State heartbeat: route=pending ready=0 routeFailure=1 control=follow 2x gameFG=0 appliedFG=0 restart=0 | setOptions=0 getState=0 ngxCreate=0 fgCreate=0 ngxEvaluate=0 presented=0 ampereCreate=0 blockedBeforeProvider=0 admissionHeld=0 menu(state=2 reason=0 factories=10/10 chains=2/2 presents=2735 input=2/0 keys=0 opens=0) suppressedRepeats=567
+[16:30:41.290] Latency monitor: state=4 frames=0 widened=0 mean=0.0 ms 1%high=0.0 ms real=0.0 ms game=0.0 fg=0.0 display=0.0 ms exact=0/1000 measured=0 no_start=0 no_flip=0 no_outputs=2747 implausible=0 (before_start=0 before_present=0 too_long=0) clamped=0 between=0 inferred=0 unassigned=0 overwritten=0 resyncs=0
+[16:31:41.318] Latency monitor: state=4 frames=0 widened=0 mean=0.0 ms 1%high=0.0 ms real=0.0 ms game=0.0 fg=0.0 display=0.0 ms exact=0/1000 measured=0 no_start=0 no_flip=0 no_outputs=4054 implausible=0 (before_start=0 before_present=0 too_long=0) clamped=0 between=0 inferred=0 unassigned=0 overwritten=0 resyncs=0
+[16:31:42.703] State heartbeat: route=pending ready=0 routeFailure=1 control=follow 2x gameFG=0 appliedFG=0 restart=0 | setOptions=0 getState=0 ngxCreate=0 fgCreate=0 ngxEvaluate=0 presented=0 ampereCreate=0 blockedBeforeProvider=0 admissionHeld=0 menu(state=2 reason=0 factories=10/10 chains=2/2 presents=4105 input=2/0 keys=0 opens=0) suppressedRepeats=567
+[16:32:41.341] Latency monitor: state=4 frames=0 widened=0 mean=0.0 ms 1%high=0.0 ms real=0.0 ms game=0.0 fg=0.0 display=0.0 ms exact=0/1000 measured=0 no_start=0 no_flip=0 no_outputs=5316 implausible=0 (before_start=0 before_present=0 too_long=0) clamped=0 between=0 inferred=0 unassigned=0 overwritten=0 resyncs=0
+[16:32:45.054] State heartbeat: route=pending ready=0 routeFailure=1 control=follow 2x gameFG=0 appliedFG=0 restart=0 | setOptions=0 getState=0 ngxCreate=0 fgCreate=0 ngxEvaluate=0 presented=0 ampereCreate=0 blockedBeforeProvider=0 admissionHeld=0 menu(state=2 reason=0 factories=10/10 chains=2/2 presents=5386 input=2/0 keys=0 opens=0) suppressedRepeats=567

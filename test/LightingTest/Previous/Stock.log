@@ -1,0 +1,4 @@
+2026-12-31T13:46:44.482532Z  INFO darner_pc::start: the game's PC version, build dev
+2026-12-31T13:46:44.482995Z  INFO darner_pc::start: this version: v2026.12.27.01
+2026-12-31T13:46:44.483826Z  INFO darner_pc::start: the game's files: C:\games\by Decepticon\GTA.6.Recomp-InsaneRamZes\Game; the player's: C:\Users\<user>\AppData\Local\darner\data\7952987A; what can be made again: C:\Users\<user>\Documents\Codex\2026-12-31\new-chat-2\LightingTest\cache
+2026-12-31T13:46:48.931815Z  WARN darner_pc::start: the game runs already, with what is in C:\Users\<user>\AppData\Local\darner\data\7952987A: it is in front now
