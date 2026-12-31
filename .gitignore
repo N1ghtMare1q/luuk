@@ -7,3 +7,9 @@
 *.pack
 *.pipelines
 *.bmp
+# perf work: logs, debug symbols, run output and caches stay local
+*.log
+*.pdb
+**/runs/
+**/cache-next/
+test/queue.rs

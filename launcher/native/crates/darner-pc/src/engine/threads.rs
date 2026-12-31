@@ -655,6 +655,8 @@ extern "system" fn run_phases(list: usize, b: usize, c: usize, d: usize) -> u64 
     });
     // SAFETY: the address the detour stored, of the function's moved start.
     let original: extern "system" fn(usize, usize, usize, usize) -> u64 = unsafe { std::mem::transmute(RUN_PHASES.load(Ordering::Acquire)) };
+    // SAFETY: this is the single producer before dispatch.
+    unsafe { super::light_pair::queue(list) };
     original(list, b, c, d)
 }
 

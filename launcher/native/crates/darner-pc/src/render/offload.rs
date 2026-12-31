@@ -66,11 +66,20 @@ static FLUSH_COUNT: AtomicU64 = AtomicU64::new(0);
 static LISTS_OFFLOADED: AtomicU64 = AtomicU64::new(0);
 
 /// `DARNER_PC_RENDER_OFFLOAD=1` (default `0`): number of worker threads (`0` = disabled).
+pub(super) fn lighting_only() -> bool {
+    static LIGHT: OnceLock<bool> = OnceLock::new();
+    *LIGHT.get_or_init(|| std::env::var("DARNER_PC_RENDER_OFFLOAD").as_deref() == Ok("lighting"))
+}
+
 pub(super) fn workers() -> usize {
     static N: OnceLock<usize> = OnceLock::new();
     *N.get_or_init(|| {
         let raw = std::env::var("DARNER_PC_RENDER_OFFLOAD").ok();
         let n = match raw.as_deref().map(str::trim) {
+            _ if lighting_only() => {
+                tracing::info!("lighting only: one D3D12 recording worker");
+                1
+            }
             Some("1") => 3,
             Some(s) => s.parse::<usize>().ok().filter(|&k| (2..=6).contains(&k)).unwrap_or(0),
             None => 0,
