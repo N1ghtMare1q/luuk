@@ -85,6 +85,13 @@ pub(crate) fn start(game: &Path, console: Option<crate::Console>, log: Option<&P
         unsafe { std::env::set_var(name, value) };
     }
     let kept = |key: &str| settings.as_deref().and_then(|s| darner_hle::settings::menu_value(s, key));
+    // The performance profile the menu keeps (`perf_profile`), or `DARNER_PERF_PROFILE`: switches the native program reads, unless set already.
+    let profile = std::env::var("DARNER_PERF_PROFILE").ok().or_else(|| kept("perf_profile"));
+    for (name, value) in perf_profile(profile.as_deref(), |name| std::env::var_os(name).is_some()) {
+        println!("settings       perf_profile: {name}={value}");
+        // SAFETY: as above.
+        unsafe { std::env::set_var(name, value) };
+    }
     // (What is shown before the game is there speaks the menu's language too.)
     darner_core::i18n::initialize(kept("language").as_deref());
     if std::env::var("DARNER_ENGINE").ok().or_else(|| kept("engine")).is_some_and(|engine| engine.trim().eq_ignore_ascii_case("classic")) {
@@ -107,6 +114,28 @@ fn written(settings: Option<&Path>, has: impl Fn(&str) -> bool) -> Vec<(String, 
     let mut lines = settings.map(darner_hle::settings::menu_vars).unwrap_or_default();
     lines.retain(|(name, value)| !has(name) && !value.contains('\0'));
     lines
+}
+
+/// Profiles of the native program's opt-in threading paths, each one switch set the launcher can start with. `stock` (or none) changes nothing.
+/// - `pair`: the lighting job is recorded in two parts on two workers (`DARNER_PAIR`), and the scheduler puts its first part ahead.
+/// - `pair_offload`: as `pair`, and the lighting part's D3D12 list is recorded on a worker of its own (`DARNER_PC_RENDER_OFFLOAD=lighting`).
+/// - `short_look`: workers look for work for an adaptive 1 to 12 us before they sleep (`DARNER_JOB_POLICY=short`).
+/// - `pair_short`: `pair` and `short_look` together.
+pub(crate) const PERF_PROFILES: &[&str] = &["stock", "pair", "pair_offload", "short_look", "pair_short"];
+
+fn perf_profile(asked: Option<&str>, has: impl Fn(&str) -> bool) -> Vec<(&'static str, &'static str)> {
+    let switches: &[(&str, &str)] = match asked.map(|p| p.trim().to_ascii_lowercase()).as_deref() {
+        Some("pair") => &[("DARNER_PAIR", "1")],
+        Some("pair_offload") => &[("DARNER_PAIR", "1"), ("DARNER_PC_RENDER_OFFLOAD", "lighting")],
+        Some("short_look") => &[("DARNER_JOB_POLICY", "short")],
+        Some("pair_short") => &[("DARNER_PAIR", "1"), ("DARNER_JOB_POLICY", "short")],
+        Some("stock" | "") | None => &[],
+        Some(other) => {
+            println!("settings       perf_profile `{other}` is none of {PERF_PROFILES:?}: stock");
+            &[]
+        }
+    };
+    switches.iter().copied().filter(|(name, _)| !has(name)).collect()
 }
 
 /// The preload's workers as they are kept: by the menu in the settings, and where it has nothing, by an earlier version's in the menu's file.
@@ -600,6 +629,19 @@ fn gigabytes(bytes: u64) -> String {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn perf_profiles_set_only_their_switches_and_never_override() {
+        assert!(perf_profile(None, |_| false).is_empty());
+        assert!(perf_profile(Some("stock"), |_| false).is_empty());
+        assert!(perf_profile(Some("nonsense"), |_| false).is_empty());
+        assert_eq!(perf_profile(Some(" Pair "), |_| false), [("DARNER_PAIR", "1")]);
+        assert_eq!(perf_profile(Some("pair_offload"), |_| false), [("DARNER_PAIR", "1"), ("DARNER_PC_RENDER_OFFLOAD", "lighting")]);
+        assert_eq!(perf_profile(Some("pair_short"), |n| n == "DARNER_JOB_POLICY"), [("DARNER_PAIR", "1")]);
+        for p in PERF_PROFILES {
+            assert!(p == &"stock" || !perf_profile(Some(p), |_| false).is_empty());
+        }
+    }
 
     /// A folder of a test's own, gone with it.
     pub(super) struct Scratch(pub(super) PathBuf);

@@ -300,10 +300,48 @@ pub(crate) fn frame(took: Duration) {
 
 /// What the workers did, for the log.
 pub(crate) fn lines() -> Vec<String> {
+    if PATH.load(Relaxed) != DEFAULT_PATH { return Vec::new(); }
     let Some(state) = STATE.get() else { return Vec::new() };
     state.settle(&mut state.since.lock().unwrap_or_else(PoisonError::into_inner));
     let counts = COUNTS.lock().unwrap_or_else(PoisonError::into_inner);
     (0..state.looks.len()).chain([LOADING]).filter_map(|turn| state.line(turn, &counts)).collect()
+}
+
+// Native keeps all three original calls. In a scripted trial the dispatch
+// stays installed but returns immediately after the original call in native mode.
+const DEFAULT_PATH: usize = 0;
+const NATIVE: usize = 1;
+const SHORT: usize = 2;
+const TRIAL_USUAL: usize = 3;
+static PATH: AtomicUsize = AtomicUsize::new(DEFAULT_PATH);
+
+fn policy(text: &str) -> usize {
+    match text {
+        "native" => NATIVE,
+        "short" => SHORT,
+        "trial" => TRIAL_USUAL,
+        _ => DEFAULT_PATH,
+    }
+}
+
+pub(crate) fn trial(name: &str) {
+    if std::env::var("DARNER_JOB_POLICY").as_deref() != Ok("trial") { return; }
+    let mode = match name {
+        "warm_normal" => TRIAL_USUAL,
+        "warm_native" => NATIVE,
+        "warm_short" => SHORT,
+        _ => return,
+    };
+    PATH.store(mode, Relaxed);
+    tracing::info!("job policy: {name}");
+}
+
+fn short_budget(previous: u32, found: bool) -> u32 {
+    if found { (previous + 2).min(12) } else { (previous / 2).max(1) }
+}
+
+thread_local! {
+    static BUDGET: std::cell::Cell<u32> = const { std::cell::Cell::new(4) };
 }
 
 /// In place of the engine's function where a worker asks its own pool.
@@ -315,6 +353,22 @@ unsafe extern "system" fn next(pool: *const Pool) -> usize {
     match STATE.get() {
         // (A pool with one worker has work now and then: that one sleeps.)
         Some(state) if job == 0 && pool.count > 1 => {
+            match PATH.load(Relaxed) {
+                NATIVE => return 0,
+                SHORT => {
+                    if state.looking.0.load(Relaxed) >= 2 { return 0; }
+                    let micros = BUDGET.get();
+                    // SAFETY: same engine pool and take function as the measured path.
+                    let found = unsafe { look_on(state, Look { micros, at_once: 2 }, pool, take, |_, _| {}) };
+                    BUDGET.set(short_budget(micros, found != 0));
+                    return found;
+                }
+                TRIAL_USUAL => {
+                    // SAFETY: as above, using the standard search window.
+                    return unsafe { look_on(state, USUAL, pool, take, |_, _| {}) };
+                }
+                _ => {}
+            }
             let turn = state.now.load(Relaxed);
             // SAFETY: as above.
             MINE.with(|mine| unsafe { look_on(state, state.look(turn), pool, take, |what, n| mine.add(turn, what, n)) })
@@ -399,6 +453,15 @@ unsafe extern "system" fn wake(event: usize) -> i32 {
 /// # Safety
 /// See [`super::install`].
 pub(super) unsafe fn install(base: usize) -> Result<(), String> {
+    let path = policy(&std::env::var("DARNER_JOB_POLICY").unwrap_or_default());
+    if path == NATIVE {
+        tracing::info!("job policy: native, no extra search or timing hooks");
+        return Ok(());
+    }
+    PATH.store(path, Relaxed);
+    if path != DEFAULT_PATH {
+        tracing::info!("job policy: {}, sleep and wake left untouched", if path == SHORT { "short" } else { "trial" });
+    }
     let asked = std::env::var("DARNER_PC_JOB_LOOK").ok();
     let looks = asked.as_deref().and_then(looks).unwrap_or_else(|| {
         if let Some(asked) = &asked {
@@ -406,9 +469,10 @@ pub(super) unsafe fn install(base: usize) -> Result<(), String> {
         }
         vec![USUAL]
     });
-    tracing::info!("the engine: its workers look on before they sleep: {looks:?}");
+    if path == DEFAULT_PATH { tracing::info!("the engine: its workers look on before they sleep: {looks:?}"); }
     let _ = STATE.set(State::new(base, looks));
     for (call, ours, engines) in [(&ASKS, next as *const () as usize, &TAKE), (&SLEEPS, sleep as *const () as usize, &SLEEP), (&WAKES, wake as *const () as usize, &WAKE)] {
+        if path != DEFAULT_PATH && !std::ptr::eq(engines, &TAKE) { continue; }
         engines.store(base + call.to, Release);
         // SAFETY: by contract; the bytes are compared, and ours take and give what the engine's do.
         unsafe { darner_loader::call_site(base + call.at, &call.is, ours) }.map_err(|e| format!("the engine: its workers at +{:#x}: {e}", call.at))?;
@@ -419,6 +483,19 @@ pub(super) unsafe fn install(base: usize) -> Result<(), String> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn short_search_stays_bounded_and_opt_in() {
+        assert_eq!(policy(""), DEFAULT_PATH);
+        assert_eq!(policy("native"), NATIVE);
+        assert_eq!(policy("short"), SHORT);
+        assert_eq!(policy("trial"), TRIAL_USUAL);
+        let mut n = 4;
+        for _ in 0..100 { n = short_budget(n, true); }
+        assert_eq!(n,12);
+        for _ in 0..100 { n = short_budget(n, false); }
+        assert_eq!(n,1);
+    }
 
     #[test]
     fn the_calls_go_where_it_says() {

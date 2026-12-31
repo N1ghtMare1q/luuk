@@ -701,6 +701,7 @@ pub(crate) struct Recorder {
     word_scratch: Vec<u32>,
     /// Optional off-thread D3D12 command-list recorder (`DARNER_PC_RENDER_OFFLOAD=1`).
     offload: Option<offload::Sink>,
+    parked: Option<offload::Sink>,
 }
 
 /// Reads a `T` of the context.
@@ -772,7 +773,8 @@ impl Recorder {
             skin: None,
             last_view: None,
             word_scratch: Vec::new(),
-            offload: offload::enabled().then(offload::Sink::new),
+            offload: (offload::enabled() && !offload::lighting_only()).then(offload::Sink::new),
+            parked: None,
         })
     }
 
@@ -901,6 +903,16 @@ impl Recorder {
                 self.number = listing::number();
                 open.name = self.number;
                 work::begins(&open);
+                // Change ownership only at list boundaries, after finish drained the old list.
+                if offload::lighting_only() {
+                    let use_worker = crate::engine::order::recording_light();
+                    if use_worker != self.offload.is_some() {
+                        std::mem::swap(&mut self.offload, &mut self.parked);
+                        if use_worker {
+                            self.offload.get_or_insert_with(offload::Sink::new);
+                        }
+                    }
+                }
                 if let Some(s) = &mut self.offload {
                     s.begin(open.list.clone());
                     s.set_descriptor_heaps(&r.views.heaps());

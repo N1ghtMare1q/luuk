@@ -61,6 +61,7 @@ struct Took {
 
 thread_local! {
     /// The job this thread is about to record.
+    static LIGHT_JOB: Cell<bool> = const { Cell::new(false) };
     static TOOK: Cell<Option<Took>> = const { Cell::new(None) };
 }
 
@@ -99,6 +100,7 @@ struct State {
     threads: usize,
     /// Whether anything is changed.
     on: bool,
+    lighting_first: bool,
     kinds: [Kind; KINDS],
     since: Instant,
     /// The frame under way: when its first job was queued (microseconds after `since`), how many there are, and which was done last, and when: that times
@@ -113,6 +115,31 @@ struct State {
 
 static STATE: OnceLock<State> = OnceLock::new();
 /// The engine's functions these stand in for.
+// Only the opt-in scripted comparison can change these flags.
+static TRIAL: AtomicU32 = AtomicU32::new(2);
+pub(crate) fn select_trial(name: &str) {
+    if std::env::var("DARNER_LIGHT_TRIAL").as_deref() != Ok("1") { return; }
+    let mode = match name {
+        "warm_stock" => 0, "warm_priority" => 1, "warm_worker" => 2,
+        _ => return,
+    };
+    TRIAL.store(mode, Relaxed);
+    tracing::info!("lighting trial switched to {name}");
+}
+
+pub(crate) fn recording_light() -> bool {
+    LIGHT_JOB.get() && TRIAL.load(Relaxed) == 2
+}
+
+fn inside_job<T>(id: usize, f: impl FnOnce() -> T) -> T {
+    struct Restore(bool);
+    impl Drop for Restore {
+        fn drop(&mut self) { LIGHT_JOB.set(self.0); }
+    }
+    let _restore = Restore(LIGHT_JOB.replace(id == 1));
+    f()
+}
+
 static RECORD: AtomicUsize = AtomicUsize::new(0);
 static MADE: AtomicUsize = AtomicUsize::new(0);
 
@@ -200,6 +227,7 @@ impl State {
             lock,
             threads,
             on,
+            lighting_first: false,
             kinds: [const { Kind { takes: AtomicU32::new(0), taken: AtomicU32::new(0), ready: AtomicU32::new(0), begins: AtomicU32::new(0) } }; KINDS],
             since: Instant::now(),
             began: AtomicU64::new(0),
@@ -256,9 +284,20 @@ impl State {
             let kind = |job: usize| ((job + r.task_id) as *const u32).read() as usize;
             // Up to the first that is none: behind a frame's jobs there is one for each thread, which sends it to sleep until the next frame.
             let mut waits = [Waits::default(); MOST];
+            let mut lighting = None;
+            let mut pair = None;
             let mut n = 0;
             while n < count.min(MOST) && job(n) != 0 {
-                if let Some(k) = self.kinds.get(kind(job(n))) {
+                let mut id = kind(job(n));
+                if id == 1 {
+                    let rank = super::light_pair::rank(job(n));
+                    if rank == 2 { id = 254; }
+                    if rank == 1 || (rank == 2 && pair.is_none()) { pair = Some(n); }
+                }
+                if let Some(k) = self.kinds.get(id) {
+                    if self.lighting_first && id == 1 && lighting.is_none() && TRIAL.load(Relaxed) != 0 {
+                        lighting = Some(n);
+                    }
                     waits[n] = Waits { takes: k.takes.load(Relaxed), ready: k.ready.load(Relaxed) <= now };
                 }
                 n += 1;
@@ -267,12 +306,12 @@ impl State {
                 return None;
             }
             let threads = (self.threads as *const u32).read_volatile();
-            let chosen = if self.on && self.ahead.load(Relaxed) < threads / 2 { choice(&waits[..n], threads) } else { 0 };
+            let chosen = if self.on && self.ahead.load(Relaxed) < threads / 2 { pair.or_else(|| lighting.filter(|&i| waits[i].ready)).unwrap_or_else(|| choice(&waits[..n], threads)) } else { 0 };
             if chosen > 0 {
                 put_first(slots, r.len, read, chosen);
                 self.ahead.fetch_add(1, Relaxed);
             }
-            let kind = kind(job(0));
+            let kind = if kind(job(0)) == 1 && super::light_pair::rank(job(0)) == 2 {254} else {kind(job(0))};
             self.kinds.get(kind)?.taken.store(now, Relaxed);
             Some(Took { kind, ahead: chosen > 0 })
         }
@@ -285,7 +324,7 @@ impl State {
         kind.ready.store(ready_at(kind.ready.load(Relaxed), kind.taken.load(Relaxed), began), Relaxed);
         kind.begins.store(average(kind.begins.load(Relaxed), began.max(1)), Relaxed);
         let own = if self.on { raise(kind.takes.load(Relaxed) >= LONG) } else { None };
-        let answer = f();
+        let answer = inside_job(took.kind, f);
         if let Some(own) = own {
             // SAFETY: the calling thread's own.
             let _ = unsafe { SetThreadPriority(GetCurrentThread(), THREAD_PRIORITY(own)) };
@@ -301,6 +340,7 @@ impl State {
     }
 
     fn name(&self, kind: usize) -> String {
+        if kind == 254 { return "lighting B".to_owned(); }
         self.names.iter().find(|(id, _)| *id as usize == kind).map_or_else(|| format!("job {kind}"), |(_, name)| name.to_string())
     }
 
@@ -366,6 +406,7 @@ extern "system" fn record(what: usize) -> u64 {
     // SAFETY: the function this stands in for, with its argument.
     let engines = || unsafe { std::mem::transmute::<usize, extern "system" fn(usize) -> u64>(RECORD.load(Acquire))(what) };
     // (The render thread has some of its own, which never were in the ring.)
+    let engines = || super::light_pair::run(what, engines);
     match (STATE.get(), TOOK.take()) {
         (Some(s), Some(took)) => s.record(took, engines),
         _ => engines(),
@@ -381,7 +422,10 @@ pub(super) unsafe fn install(base: usize, hooks: &'static Hooks) -> Result<(), S
     let on = std::env::var("DARNER_PC_JOB_ORDER").map_or(true, |v| v.trim() != "0");
     let to = i32::from_le_bytes(ring.take.bytes[1..].try_into().expect("four bytes"));
     let lock = (base + ring.take.rva + 5).wrapping_add_signed(to as isize);
-    let _ = STATE.set(State::new(ring, phases.names, lock, base + ring.threads, on));
+    let mut state = State::new(ring, phases.names, lock, base + ring.threads, on);
+    state.lighting_first = on && phases.names.contains(&(1, "lighting")) && std::env::var("DARNER_LIGHT_FIRST").as_deref() != Ok("0");
+    tracing::info!("lighting priority experiment: {}", state.lighting_first);
+    let _ = STATE.set(state);
     // SAFETY (all of it): by contract; ours take and give what the engine's do.
     unsafe {
         super::before(base, &phases.invoke, record as *const () as usize, &RECORD, WHAT)?;
@@ -551,6 +595,30 @@ mod tests {
 
         fn takes(&self, kinds: &[(usize, u32)]) {
             kinds.iter().for_each(|&(kind, us)| self.state.kinds[kind].takes.store(us, Relaxed));
+        }
+    }
+
+    #[test]
+    fn lighting_scope_is_nested_and_thread_local() {
+        assert!(!recording_light());
+        inside_job(1, || {
+            assert!(recording_light());
+            inside_job(11, || assert!(!recording_light()));
+            assert!(!std::thread::spawn(recording_light).join().unwrap());
+            assert!(recording_light());
+        });
+        assert!(!recording_light());
+    }
+
+    #[test]
+    fn lighting_experiment_respects_readiness_and_order_switch() {
+        for (on, ready, expected) in [(true, true, 1), (true, false, 11), (false, true, 90)] {
+            let mut ring = Ring::new(127, on);
+            ring.state.lighting_first = true;
+            ring.takes(&[(1, 100), (11, 7000), (90, 400)]);
+            if !ready { ring.state.kinds[1].ready.store(u32::MAX, Relaxed); }
+            ring.queue(&[Some(90), Some(11), Some(1), None]);
+            assert_eq!(ring.take().0, Some(expected));
         }
     }
 

@@ -24,6 +24,7 @@ mod looks;
 pub mod map_cursor;
 pub(crate) mod job_room;
 pub(crate) mod object_room;
+pub(crate) mod light_pair;
 pub(crate) mod order;
 pub(crate) mod parallel;
 pub mod rain;
@@ -118,6 +119,7 @@ pub unsafe fn install(base: usize) -> Result<(), String> {
         small::install(base, hooks)?;
         jobs::install(base)?;
         order::install(base, hooks)?;
+        light_pair::install(base)?;
         effects::install(base)?;
         first_person::install(base, hooks)?;
         view_angle::install(base);

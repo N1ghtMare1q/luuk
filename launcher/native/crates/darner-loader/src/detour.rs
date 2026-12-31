@@ -534,3 +534,16 @@ mod tests {
         }
     }
 }
+
+
+/// Replace one verified call with a branch to a continuation selector.
+/// # Safety
+/// The caller owns the mapped code before execution. The selector must
+/// balance the stack and resume at a verified instruction boundary.
+pub unsafe fn branch_from_call(site: usize, original: &[u8; 5], selector: usize) -> Result<(), DetourError> {
+    if original[0] != 0xe8 { return Err(DetourError::OtherCode(site)); }
+    let mut instruction = [0xe9; 5];
+    instruction[1..].copy_from_slice(&reach(site, selector)?.to_le_bytes());
+    // SAFETY: the startup installer has exclusive access.
+    unsafe { patch(site, original, &instruction) }
+}

@@ -586,7 +586,12 @@ impl Scene {
                             tracing::info!("scene: weather {name}, {}", stamp(frame));
                         }
                         Step::Wait(ms) => self.doing = Doing::Wait { until_ms: now + ms },
-                        Step::Measure(name, ms) => self.doing = Doing::Measure { name, ms, until_ms: now + ms, most_ms: now + ms + IDLE_MOST_MS },
+                        Step::Measure(name, ms) => {
+                            crate::engine::order::select_trial(&name);
+                            crate::engine::jobs::trial(&name);
+                            crate::engine::light_pair::trial(&name);
+                            self.doing = Doing::Measure { name, ms, until_ms: now + ms, most_ms: now + ms + IDLE_MOST_MS };
+                        },
                         Step::Decide => match self.bench.as_mut().map_or(Ok(Vec::new()), bench::Bench::decide) {
                             Ok(more) => self.steps.extend(more),
                             Err(why) => return Some(End::Lost(why)),
@@ -661,6 +666,12 @@ impl Scene {
                     }
                     let times = latest(&crate::render::frames::last_minute(), *ms as f32);
                     let long: f32 = times.iter().sum();
+                    if !times.is_empty() && std::env::var("DARNER_LIGHT_TRIAL").as_deref() == Ok("1") {
+                        let mut sorted = times.clone();
+                        sorted.sort_unstable_by(f32::total_cmp);
+                        let p = |n: usize| sorted[(sorted.len() * n).div_ceil(100) - 1];
+                        tracing::info!("trial {name} ms median={:.2} p95={:.2} p99={:.2} max={:.2}", p(50), p(95), p(99), p(100));
+                    }
                     tracing::info!("scene: measure {name}: {} frames in {long:.0} ms, {:.1} a second, {}", times.len(), 1000.0 * times.len() as f32 / long.max(1.0), stamp(frame));
                     if let Some(bench) = &mut self.bench {
                         bench.takes(name, times);
